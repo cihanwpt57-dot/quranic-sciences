@@ -1,0 +1,25 @@
+{
+  "title": "Guidance to the Science of the Qur'an",
+  "title_ar": "علوم القرآن",
+  "teacher": "Ustadh Masood Yusuf",
+  "playlist": "https://www.youtube.com/playlist?list=PLktLS9_98MkQvZ5QIPk5WUNKtzdzXJwcF",
+  "language": "auto",
+  "description": "English lessons (DQM Channel, 2023-02-19): Ustadh Masood Yusuf, Guidance to the Science of the Qur'an, Parts 1-2. 2 recordings, about 2.5 hours.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/Guidance to the Science of the Quran/Ustadh Masood Yusuf"
+  },
+  "notes": [
+    "The playlist is the DQM Channel playlist of Mufti Abdurrahman Mangera's \"Qur'anic Sciences in 30 Days\"; these two lessons are its positions 35-36 (videos lnI2FeowMXk, ncpluvFo8W0) and are numbered 1-2 here (Talip, 2026-11-29: own series).",
+    "Whisper large-v3, without VAD and without hotwords, language auto (English lessons with Arabic quotations). Unreviewed machine output.",
+    "Topics and file names (2026-12-02) are suggestions taken from the Whisper transcripts by scripts/lesson_topics.py (DeepSeek on OpenRouter), not checked by listening. The YouTube titles are kept in renames.json."
+  ],
+  "topics": {
+    "1": "Introduction to Ulum al-Quran and Manzumat al-Zamzami",
+    "2": "Definition of the science of tafsir"
+  },
+  "youtube_ids": {
+    "1": "lnI2FeowMXk",
+    "2": "ncpluvFo8W0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Tefsir Dersleri (tafsir of the whole Qur'an), Turkish lessons",
+  "title_ar": "",
+  "teacher": "Shaykh Ihsan Senocak",
+  "playlist": "https://www.youtube.com/playlist?list=PLGrsbhkblZMnW1w1D37k1g9ZtzoJDpTEQ",
+  "language": "tr",
+  "description": "Tafsir lessons of İhsan Şenocak (Hanafi) in Turkish, from the introduction and al-Fatiha to al-Falaq and an-Nas, as collected in a playlist by another channel. 370 entries, about 367 h.",
+  "notes": [
+    "First Turkish series in this repo; language 'tr' tested on lesson 3 first (2026-12-12).",
+    "The teacher is Hanafi: not a Shafi'i fiqh source.",
+    "The playlist was put together by another channel ('Hasan'); course numbers (sura/part) are partly out of order and have gaps. Lesson numbers are playlist positions.",
+    "'Shaykh' by the naming rule (Turkish: Hoca).",
+    "'Altyazı M.K.' (Turkish for 'subtitles: M.K.') is invented by Whisper in music or silence, mostly at the end of a video: 311 such lines in 159 lessons, up to 15 in a row (56, 82, 111). Not speech; ignore them (2026-12-13)."
+  ],
+  "topics": {},
+  "origin": {
+    "type": "youtube",
+    "folder": "Tafsir/Tafsir Lessons/Shaykh Ihsan Senocak"
+  }
+}

@@ -1,0 +1,199 @@
+# 222 - Sura al-Ma'ida 52-54
+
+[00:12](https://youtu.be/z7vHJ6sszsE?t=12) As-salamu alaykum wa rahmatullahi wa barakatuh, I pray you all well, right, okay, al-Fatiha,
+
+[00:36](https://youtu.be/z7vHJ6sszsE?t=36) بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله وسلم وبارك على سيدنا محمد وعلى آله وصحبه أجمعين اللهم علمنا ما ينفعنا وانفعنا بما علمتنا
+
+[01:02](https://youtu.be/z7vHJ6sszsE?t=62) Okay,
+
+[01:14](https://youtu.be/z7vHJ6sszsE?t=74) so Alhamdulillahi Rabbil Alameen Allah blessed us with a look at the verses of Surah Al-Ma'idah So the last time we looked at the prohibition Where Allah subhanahu wa ta'ala forbade the believers from taking the Jews and the Christians as allies And as we said last time, there are certain rulings regarding this So does it mean you can't have non-Muslim friends?
+
+[01:40](https://youtu.be/z7vHJ6sszsE?t=100) No لا ينهكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم وتقصطوا إليهم إِنَّ اللَّهَ يُحِبُّ الْمُقْصِطِينَ As we see in Surah Al-Mumtahana, Allah subhanahu wa ta'ala does not forbid you from those who do not fight you And he's talking to the Sahaba, and generally the ruling applies From those who do not fight you and who haven't tried to force you out of your homes He doesn't forbid you to be good to them and to be just with them Allah loves those who are just and good to people, right?
+
+[02:13](https://youtu.be/z7vHJ6sszsE?t=133) So that's not a problem. So the issue is people who are actively at war with the believers is forbidden. So that alliance is forbidden. The alliance in the sense that you let them into your private discussions and they could be privy to matters that can harm believers.
+
+[02:35](https://youtu.be/z7vHJ6sszsE?t=155) So that's not permitted. As for those who don't speak or don't show enmity through their words but their deeds kind of indicate that they have enmity then obviously you be careful with them. But from the Jews and the Christians and other non-Muslims there are people who are good, fair, kind, they don't have ulterior motives and if you are good to them they are good to you and if they are good to you you can be good to them, no problem.
+
+[03:04](https://youtu.be/z7vHJ6sszsE?t=184) someone like that it's not it's not who's you know who we're talking about so then now what we found is that the munafiqoon were making alliances with them and they didn't want to leave them as we saw وَمَنْ يَتَوَلَّهُمْ فَإِنَّهُ مِنْهُمْ as Allah said whoever makes these alliances with them becomes their ally he's one of them right so Allah Allah then shows us how they make these alliances, why, and what's the end result.
+
+[03:43](https://youtu.be/z7vHJ6sszsE?t=223) He says فَتَرَوَا الَّذِينَ فِي قُلُوبِهِمْ مَرَضٌ يُسَارِعُونَ فِيهِمْ So you see those with sickness in their hearts racing for their guardianship. يَقُولُونَ نَخْشَىٰ أَن تُصِيبَنَا دَائِرًا They say we fear a turn of fortune with strikers فَعَسَىٰ اللَّهُ أَن يَأْتِيَ بِالْفَتْحِي أَوْ أَمْرٍ مِنْ عِنْدِهِ So perhaps Allah will bring about your victory or another favor by His command
+
+[04:17](https://youtu.be/z7vHJ6sszsE?t=257) فَيُصْبِحُوا عَلَىٰ مَا أَصَرُّوا فِي أَنفُسِهِمْ نَادِمِينَ And then resultantly they will regret what they have hidden in their hearts Or what they have been saying secretly to themselves in their hearts So Fah, the Fah right at the beginning is to show this follows on from the previous discussion That they have no guidance So you will see either to the Messenger SAW or to anyone who can look Any of the believers And it's just criticism and further blame of them for their stance.
+
+[04:52](https://youtu.be/z7vHJ6sszsE?t=292) They have no guidance and Allah SWT will leave them with their disease of nifaq. Right.
+
+[05:02](https://youtu.be/z7vHJ6sszsE?t=302) فَتَرَىٰ الَّذِينَ فِي قُلُوبِهِمْ مَرَضٌ You see those in whose hearts is a marad, an illness. So, this is, you know, if a heart is, if a believer is someone who is able to remain firm and strong in obedience to Allah and His Messenger, with loyalty to Allah and His Messenger, and to shun the ways of hypocrisy, then that's a sound heart, that's a healthy heart, Allah subhanahu wa ta'ala describes it.
+
+[05:35](https://youtu.be/z7vHJ6sszsE?t=335) whereas someone who has this hypocrisy inside him and you know he shows one face to the believers but yet secretly he pines and wishes for the enemies of the believers to win that's not iman you know that that's that's hypocrisy so his state is compared to the state of someone who's sick and ill his heart is sick because faith is you know it lies in the heart so his his heart is ill and sick you know much like you know like you've all seen images of a healthy pair of lungs or you know someone who's just lived his life uh looking after himself and then and then the the lungs of a smoker which have been you know just you know you just
+
+[06:20](https://youtu.be/z7vHJ6sszsE?t=380) you can't even look at them that's how disgusting they you know they end up you know with all the tar and all all the other chemicals and carcinogens in the cigarettes causing all that harm to them. It's just, there's a stark difference. So in the same way, a heart that's thriving and rich with love of Allah and His Messenger and a desire for good for the believers is very different.
+
+[06:46](https://youtu.be/z7vHJ6sszsE?t=406) It's like a healthy heart compared to the heart of someone who's sick with hidden agendas and desires to harm uh the believers and for harm to come to them while putting on this face no we're with you we've been with you all along you know i'm you know you know that kind of attitude so he says you'll see those in whose hearts are illnesses illnesses, right, and so it just shows this illness of nifaq that they have, so, yeah, so Allah subhanahu wa ta'ala is saying to the messenger, sallallahu alayhi wa sallam, all the believers, and you can include both
+
+[07:31](https://youtu.be/z7vHJ6sszsE?t=451) of them, right, so this expression of, you know, that their hearts are sick is a really beautiful expression, like it really hits the nail on the head and you know they're not firm they don't stick to one thing it's you know the others on the verge of you know betraying the believers this kind of thing and that's that's the nature of the munafiq that's the nature of the munafiq so he says you'll see these those in in whose hearts is a sickness يُسَارِعُونَ فِيهِمْ hastening amongst them
+
+[08:10](https://youtu.be/z7vHJ6sszsE?t=490) meaning that they've always been with them so in that group, meaning the Jews and the Christians who were against the believers at that time it's like these people, the مُنَافِقُونَ were always with them and amongst them in the first place it's not that they entered their group no they were there with them and they just keep moving about within that circle that's what he's saying so really you know powerful way of expressing that their support and loyalty has always been with them right and also you know the yusari'un once again hastening with speed they raise some vibe with each other you know you know to
+
+[08:55](https://youtu.be/z7vHJ6sszsE?t=535) from one sin to another from one vengeful, harmful scheme against the believers to another constantly that's what they do and يُسَارِعُونَ فِيهِمْ so in this is some tasliya some consolation to the Prophet صلى الله عليه وسلم and a warning to him and his believers to just be aware of what this group is like and what they do and what they say because once you're aware of someone then you can take you can take appropriate measures hmm against them right and also you can say you sorry owner fee him it's like that the moala they're
+
+[09:41](https://youtu.be/z7vHJ6sszsE?t=581) taking making these people have as allies if you imagine that as a box these people are in that box not not entering but they're in that box and they're really strong and firm in this matter of having these secret alliances or these open alliances with those who would harm the believers right okay so Allah subhanahu wa ta'ala so who's he talking about like last we said Abdullah ibn Ubay and others you know Ubad ibn Samit you know he relinquished his alliances with these people when the matter when the matter became clear but Abdullah ibn Ubay ibn Salul So he says, what do they do?
+
+[10:19](https://youtu.be/z7vHJ6sszsE?t=619) What will you see from them?
+
+[10:22](https://youtu.be/z7vHJ6sszsE?t=622) يَقُولُونَ نَخْشَىٰ أَن تُصِيبَنَا دَائِرًا So they say, we fear, not just fear, we're, you know, extremely afraid, right? You know, they're petrified of this possibility.
+
+[10:39](https://youtu.be/z7vHJ6sszsE?t=639) possibility we're really really afraid that some matter will afflict us a calamity will affect afflict us so asaba yusibu and tusibu here as we said it's like an arrow hitting the mark that's something coming and with precision hitting the mark so there's there's a what's the word so this word for calamity you could say um it's the equivalent of saying the blows of fate
+
+[11:12](https://youtu.be/z7vHJ6sszsE?t=672) or you know the waves from a sea of troubles what did Hamlet say to be or not to be that is the question whether it is nobler to take arms no
+
+[11:24](https://youtu.be/z7vHJ6sszsE?t=684) to be or not to be that is the question
+
+[11:31](https://youtu.be/z7vHJ6sszsE?t=691) I've forgotten the line I know the second half or to take arms against a sea of troubles and by opposing end them are to die to sleep but there's the rob because i've missed uh i forgot one aspect of it anyway so a daira is basically the things that come with time as time passes events occur so you could say the the uh periodic blows of fate right so this a horrible event coming and in afflicting us that's what they said that's that's what they're afraid of so they're saying that um So they're saying that what we're afraid of is that a horrible, they're saying this to the believers, right, they're saying this to the believers, we're
+
+[12:17](https://youtu.be/z7vHJ6sszsE?t=737) afraid of a horrible turn of events or a really, you know, disliked event occurring that will just change things completely. completely so what they mean when they're saying this to the believers there's two possibilities one is what they're saying is the same to the believers that we don't want to end up in a situation where the disbelievers um end up on top right so if they end up being the victors we don't you know that's why we don't want to relinquish our alliances that's one position that abu sa'ud mentions um yeah and then there's there's another
+
+[13:02](https://youtu.be/z7vHJ6sszsE?t=782) position is that they're saying uh you know or they say amongst themselves actually not to the believers you know we're afraid uh to relinquish our alliances, lest our allies, like the Jews and Christians and disbelievers, end up on top and the believers are losers.
+
+[13:21](https://youtu.be/z7vHJ6sszsE?t=801) And so we don't want them to say, well, you were our allies and then you left us, so we're not going to be good to you now. You know, you can suffer their fate. They don't want that. Or there's another position, which is that a calamity could occur, like a natural disaster or something, or a drought or something, and it would leave them in a difficult situation and the only people who we could go to for help would be our allies, these people, and then they wouldn't help us, right?
+
+[13:50](https://youtu.be/z7vHJ6sszsE?t=830) So you could combine it, but I think the first one is definitely stronger. So it's as though they're saying to the believers, we're with you, even though in their hearts they're not. Had they really been with them, they would have seen these people are treating us as enemies and then they would have relinquished there and ended their alliances.
+
+[14:08](https://youtu.be/z7vHJ6sszsE?t=848) But they're saying, no, we don't want to leave them, we want to maintain the alliance, lest they end up winning. If these people end up winning, well, we're with them anyway, in word. So no harm will come to us, but if they end up winning, and we've relinquished our alliances, then some harm could occur to us.
+
+[14:26](https://youtu.be/z7vHJ6sszsE?t=866) That would be like a terrible blow. So we don't want that to happen.
+
+[14:36](https://youtu.be/z7vHJ6sszsE?t=876) It could be a statement that they said to believers Like an excuse Them leaving it open-ended A calamity to occur But in reality they mean one particular meaning But they've left it open-ended So it could be interpreted in another way But what it does is It shows that they have no real faith
+
+[14:56](https://youtu.be/z7vHJ6sszsE?t=896) And their confidence in the promise of Allah subhanahu wa ta'ala is is non-existent right so Allah subhanahu wa ta'ala then says
+
+[15:11](https://youtu.be/z7vHJ6sszsE?t=911) so uh it could very well be so asa so it could you could say it could very well be that Allah the supreme king could bring about a fat or a tremendous matter from himself what does this means so firstly asa is said in situations where um where there's hope and but the point is that allah subhanahu wa ta'ala when it's you there's a principle all the world mentioned that whenever asa is used for allah with with if allah uses it in the quran regarding himself then it's a a certainty.
+
+[15:50](https://youtu.be/z7vHJ6sszsE?t=950) So as they say, like Abu Su'ud says, Al-kareem, idha atma'a at'ama plain words. A generous man, if he gives you hope like you'll get food, he feeds you. Right? And Allah is Akramul Akramin. The most generous of anyone who's ever showed any generosity.
+
+[16:09](https://youtu.be/z7vHJ6sszsE?t=969) Right? Subhanahu wa ta'ala. So he's saying that, well it's very likely or you know it's a certainty now that Allah will bring a Fath. What does Fath mean? literally you can translate as open but the the main meanings of the word fat is for something to become wide for something to become wide and vast after it was tight and constricted right that's one meaning so it's something tight and constricted and then it becomes wide and vast so their situation it might be dire and difficult and there's enemies and threats all around and Allah makes the situation change where the believers are now on top winning with all the resources that they could need and all matters being facilitated.
+
+[16:54](https://youtu.be/z7vHJ6sszsE?t=1014) That's one meaning. The second meaning is that is a decisive decision in a case of between two parties where there's a dispute or there's an argument between two parties or it could be rivalry or a matter that's occurring between two groups whether it's a court case or otherwise and a decisive decision that is a fatah right our lord decree you know a judge between us and our people you know with the truth a supplication in the quran or the third meaning is a victory so
+
+[17:39](https://youtu.be/z7vHJ6sszsE?t=1059) fath that allah will certainly bring a fath a victory or an ease after difficulty you know a situation of vastness after a situation of constrictedness or a decisive decision so all of these meanings are intended so allah will bring something like this oh a tremendous matter from his own self, from himself.
+
+[18:09](https://youtu.be/z7vHJ6sszsE?t=1089) I mean, he literally from his presence, but he's not in a place. So the matter is so significant. It's as though it could be ascribed to the India, the witness of Allah. So it's metaphorically, it's just saying something huge and amazing.
+
+[18:26](https://youtu.be/z7vHJ6sszsE?t=1106) But what's the difference between the first, the fatah and this? They say the fatah would be through the believers believers taking the means and then finding an outcome. Whereas this, this is a case of Allah making something happen without anyone taking any means.
+
+[18:47](https://youtu.be/z7vHJ6sszsE?t=1127) It's unplanned, unknown and it just occurs. Allah makes a matter occur without any matter, without any planning or effort going into it. Such as Nu'aym ibn Mas'ud accepting Islam in the middle of the the battle of the trench and then that turned the tide of you know this not turn the tide it prevented the Bani Qurayza from allying with the idolaters and them attacking the believers from behind and the idolaters attacking from over the trench at the same time and also causing you know disunity between the two groups so it just happened Allah made it happen So, for
+
+[19:32](https://youtu.be/z7vHJ6sszsE?t=1172) yusbihu ala ma asarru fi antihim nadimeen And if Allah does this and brings about a fatah or a matah Purely just from Himself that no one else can ascribe any hand in What will happen then these people will end up For yusbihu And when the matah is clear So subh is for light for the dawn early morning where darkness turns to light so when matters are unclear for them it's like darkness right or even you can say that you know that there's doubt as to what the final outcome will be but when Allah makes one of these two matters happen it's now you've
+
+[20:17](https://youtu.be/z7vHJ6sszsE?t=1217) left the uncertainty and going to certainty so for you speaker so they become but with the money me word now that also means that to enter the morning alama asarru fi anfusihim so they become regarding what they were used to secretly say amongst themselves or to themselves in their own hearts but amongst themselves they become nadimeen truly truly completely remorseful and full of regret why not regret out of we did something wrong and you know we wish we hadn't but because they've been proven wrong you picked the wrong side and you lost right basically so you know so they would end up with
+
+[21:02](https://youtu.be/z7vHJ6sszsE?t=1262) this extreme regret uh that comes you know which shows that you know um you know they'll have a lot of pain you know this is regret and remorse uh is one of the forms of emotional pain people feel pain and sadness because of it especially when the stakes stakes are high and here the stakes are very high dunya and akhira so that's what's being said here so you know it's about who has the last laugh you know and alhamdulillahi rabbil alameen you know ultimately Allah wins right so he says you can read this as so
+
+[21:48](https://youtu.be/z7vHJ6sszsE?t=1308) there's three qiraat here and those and the believers say right so a separate thing this happens and the believers will say that's one meaning and another one is without the wow the believers will say um following on from that you could say actually
+
+[22:10](https://youtu.be/z7vHJ6sszsE?t=1330) so um as a result of the previous thing the believers will say there's slight nuances one says, I won't go into them, but that's basically the three qira'at here.
+
+[22:25](https://youtu.be/z7vHJ6sszsE?t=1345) وَيَقُولُ الَّذِينَ آمَنُوا أَهَٰئُلَٰئِ الَّذِينَ أَقْسَمُوا بِاللَّهِ جَهْدَ أَيْمَانِهِمْ إِنَّهُمْ لَمَعَكُمْ حَبِطَتْ أَعْمَالُهُمْ فَأَصْبَحُوا خَاصِرِينَ Only then the believers will ask one another, are these the ones who swore solemn oaths by By Allah that they were with you, their deeds have been in vain, so they have become losers.
+
+[22:48](https://youtu.be/z7vHJ6sszsE?t=1368) So there's a couple of ways of understanding this. The first one is, here what's happening is showing just how bad the situation will be for these people that make alliances with the enemy, with the enemies of the Sahaba, and who they've been forbidden to make alliances with.
+
+[23:09](https://youtu.be/z7vHJ6sszsE?t=1389) So he says, it's as though the believers will speak to the Jews of Medina, right? It's as though he's saying, and the believers will be addressing them and saying to them, pointing to the hypocrites who are the allies of the Jews, right?
+
+[23:28](https://youtu.be/z7vHJ6sszsE?t=1408) So the believers will be speaking to the Jews, pointing to the hypocrites and saying, أَهَا أُولَٰئِ الَّذِينَ أَقْسَمُوا بِاللَّهِ Are these people the ones who swore by God جَهْدَ أَيْمَانِهِمْ The ones who swore by God that they're with you and their oaths جَهْدَ أَيْمَانِهِمْ It's as though, what's an oath?
+
+[23:53](https://youtu.be/z7vHJ6sszsE?t=1433) It's a statement with reference to something important or sacred that's used to emphasize a point that's being made or to stop someone thinking that you're lying or to really get a point across that you really want to say something or you feel something from your perspective so the word Jahad is when something's an intense form of something so like you when you put all of your effort into something you know like for example the hadith where Sayyidina Jibreel in the first revelation came and he squeezed the Prophet sallallahu alaihi wa sallam and then he said he squeezed me until I reached my very limit
+
+[24:39](https://youtu.be/z7vHJ6sszsE?t=1479) right so it's as though these people are swearing such it was very beautiful Ibarra a very beautiful statement it's as though they're swearing oaths by God and that their oaths are so intense and said with so much hyperbole and such wordings to emphasize the oath itself it's as though the oaths are tired the very oath has been fatigued by doing its best to emphasize the point that they're making that they're with you that they'll be supporting you
+
+[25:15](https://youtu.be/z7vHJ6sszsE?t=1515) because the Jewish people in Medina what they were doing they were hoping to have the alliance and support and military aid of the Munafiqun of the hypocrites and the hypocrites were there showing love to them and they were with you in ease and difficulty and no matter what happens we won't obey anyone it comes to opposing you and if you know if they fight you will fight them if they make you leave then you know we leave as well all of these things they were saying it was all it was all just a show it was all just a show right so that's uh you know um that's one position that's one position about what this means that that um they're
+
+[26:00](https://youtu.be/z7vHJ6sszsE?t=1560) speaking it's the believers saying this to the jews of medina so in reality actually um with this position if you took this then it would mean that they're actually you know saying to the uh you know to to the jews of medina there that they would have been saying look you know you made the you know you made the wrong allies and you know they said one thing but they've gone into a different thing just highlighting you know their mistake and you know just showing look you went wrong you made the wrong choices so that's one position and the other position is that it refers to the believers speaking to each other yeah that the believers
+
+[26:45](https://youtu.be/z7vHJ6sszsE?t=1605) saying to each other um like by way of criticism like so they're saying are these the ones who swore uh solemn oaths uh that they were with you like are these the people who are saying to you know to you or believers so the believers saying to the believers that these ones who swore all these oaths and emphasized that they were with you and you know uh against uh against any opponents and you know you know they they'll always support you so this is an expression of you know and you know just shock uh uh you know their treachery and their betrayal and their duplicity right and so
+
+[27:30](https://youtu.be/z7vHJ6sszsE?t=1650) you know and they're lying you know regarding that so that's so uh so then we have the statement their deeds have been in vain so it's like their deeds have been like demolished and and destroyed so this statement so they are the deeds are ruined now so now that they're losers
+
+[27:58](https://youtu.be/z7vHJ6sszsE?t=1678) so their deeds have been ruined so now they have become once again once everything was dark it wasn't known but now everything's light has become clear what's their end result they're khasireen, true, complete losers in this life and the next, right?
+
+[28:16](https://youtu.be/z7vHJ6sszsE?t=1696) And so this statement, حَبِطَتْ مَا أَعْمَالُهُمْ it could be part of what the believers said to each other, or they said to the first group, and by way of observation, how things panned out for them. Or it could be seen as Allah's comment on the entire situation and their fate.
+
+[28:38](https://youtu.be/z7vHJ6sszsE?t=1718) And I believe the last one seems stronger, and the latter but they're both both valid so then he says to the believers addressing the believers and or people of Iman that look Allah doesn't need anyone Allah doesn't need these people we need Allah so he's saying as a rule to them that if you don't if you make these alliances And you turn away from Allah Then Allah will bring people who won't do what you did He'll bring better people Who'll do what they were supposed to do
+
+[29:17](https://youtu.be/z7vHJ6sszsE?t=1757) So he says O believers
+
+[29:21](https://youtu.be/z7vHJ6sszsE?t=1761) Beware And you know Pay attention to this Your Iman calls you to this To learn Taking a lesson from this
+
+[29:32](https://youtu.be/z7vHJ6sszsE?t=1772) Whoever among you abandons his faith
+
+[29:36](https://youtu.be/z7vHJ6sszsE?t=1776) فَسَوْفَ يَأْتِ اللَّهُ بِقَوْمٍ يُحِبُّهُمْ وَيُحِبُّونَهُ Then Allah will replace them with others who love Him, who He loves and they love Him. Right? That's the order is important. It's because He loves them that they're able to love Him and do all sorts of good.
+
+[29:57](https://youtu.be/z7vHJ6sszsE?t=1797) He gives them tawfiq. What are the distinguishing traits? a dhillatin alal mu'mineen they will be humble with the believers a izzatin alal kafireen firm with the disbelievers both sides of the same coin yujahiduna fi sabili allahi wala yakhafuna lawma tala'im they will struggle and strive or they will struggle in the way of Allah which either sometimes it's speaking the truth even when saying it can bring back a lot of harm on a person like, what is it, the hadith, I believe it's a hadith, Afdalu al-jihad, kalimatul haqqi, ainda sultan al-jair,
+
+[30:40](https://youtu.be/z7vHJ6sszsE?t=1840) speaking, the best form of jihad, yes, it's a hadith, aw kamakal alayhi salatu wasalam, that the best form of jihad or struggling is speaking a truth, saying a true statement in the presence of a tyrannical ruler. Because if you say something, especially if you're criticizing what he's doing, then he's most likely going to punish you but it takes nerve to say this and then he says
+
+[31:10](https://youtu.be/z7vHJ6sszsE?t=1870) or in a military sense
+
+[31:15](https://youtu.be/z7vHJ6sszsE?t=1875) they don't fear the criticism of any critic
+
+[31:22](https://youtu.be/z7vHJ6sszsE?t=1882) that is the favor of Allah he grants it to whoever he wills And Allah is all-bountiful, all-knowing Okay, so what's happening here So he says O believers, your Iman entails that you listen and take a lesson from this So it's a rule
+
+[31:45](https://youtu.be/z7vHJ6sszsE?t=1905) So even more emphasis that the two daals are separated
+
+[31:51](https://youtu.be/z7vHJ6sszsE?t=1911) Whoever reneges from his religion, abandons it Which is what? leaving it after knowing it's the truth and reneging and going into disbelief right and so leaving the truth and going back to falsehood and you know it's a serious serious thing Allah protect us no one wants to be in this situation on the Day of Judgment it's bad enough someone knowing the truth and then rejecting it but then knowing the truth accepting it affirming it and then saying no it was all lies I was only pretending or whatever and then rejecting it.
+
+[32:27](https://youtu.be/z7vHJ6sszsE?t=1947) That's a serious offense. So Allah protect us. So He's saying he doesn't need us, right? So this irtidad, did it happen? Yes. So this is one of the verses where Allah indicated something would happen like other verses like in Surah Al-Fatih, there are verses like this.
+
+[32:44](https://youtu.be/z7vHJ6sszsE?t=1964) Allah indicated something would happen and And then it did. So all in all as Imam Alusi mentions there were certain tribes there was 11 tribes who left who left Islam right and who are they so the first were Banu Mudlij and so from Yemen and then they had al-Aswad al-Ansi he was their ruler I believe he claimed to be a prophet Banu Hanifa who Musaylimah the big liar al-Kadhaab was from Banu Asad the people of Tuleyha ibn Khuwailid al-Asri.
+
+[33:23](https://youtu.be/z7vHJ6sszsE?t=2003) So these three in the time of the Prophet. Then there were seven in the time of Sayyidina Abu Bakr when he was the Khalifa. Fazara, Ghatafan, Bani Sulaym, Bani Yerboor,
+
+[33:37](https://youtu.be/z7vHJ6sszsE?t=2017) some of Bani Taym, Bani Kindah and Bani Bakr ibn Wael. And one group in the time of Sayyidina Ibn Umar, Ghassan, the people of Jabal Ibn Al-Aiham, and these people left, Abu Bakr fought them and then they returned back to Islam, because some were saying we're not going to pay Zakat, we'll just keep praying, we won't pay Zakat, and there were a number of issues, too many to go into right now.
+
+[34:12](https://youtu.be/z7vHJ6sszsE?t=2052) know, Banu Hanifa was the famous one because Musaylimah claimed to be a prophet, and there were three tribes like that. And then Wahshi ibn Harb, the man who killed Sayyidina Hamza ibn Abdul Muttalib, the uncle of the prophet Uhud, he ended up redeeming himself, he ended up killing Musaylimah.
+
+[34:32](https://youtu.be/z7vHJ6sszsE?t=2072) So he's saying that whoever reneges and leaves his religion like this that Allah doesn't need you right you know and you know you're going to be you know this these people will be the losers however there'll be others who Allah will give much good to because they're firm and they stay loyal to him and what are their qualities so he says for Saufa, Saufa a future thing that it will happen it's a promise even though it takes time but Allah will make it it happen, so it's a promise from Allah Allah the Supreme King will bring
+
+[35:14](https://youtu.be/z7vHJ6sszsE?t=2114) He'll bring about a people, and the word Qawm indicates strength anyway, that whatever they do, that you know or this quality of loving them and for them from Allah is strong, right so Allah will bring these people produce these people
+
+[35:31](https://youtu.be/z7vHJ6sszsE?t=2131) He loves them love for human beings is an emotion that makes you want to be with someone one or do good to them or want good for them. Allah subhanahu wa ta'ala does not have emotions so like Imam Alusi says love in a way that fits befits Allah subhanahu wa ta'ala's absolute perfection and like he says he loves various categories of people and you know we leave the meaning to Allah that's the safest thing here right and so what it actually entails but part part of that, like with Rahmah, that we can infer that He wants good for them, He wants guidance for them, He wants to show His tremendous generosity and blessings to them and give them the greatest gifts that
+
+[36:16](https://youtu.be/z7vHJ6sszsE?t=2176) His servants get. From all the servants, those He loves get the best. So He loves them, وَيُحِبُّونَهُ and وَيُحِبُّونَهُ they love Him as a result as well of him loving them he loved them subhanahu wa ta'ala you know um allah's knowledge of us you know he's known of us before he created us and you know it's it's a it's a special gift so we ask allah to make us of these people who he loves in this way people who uh you know are honored with this you know love from allah subhanahu wa ta'ala and in like with the hadith when allah loves a person he calls Jibreel tells Jibreel and then Jibreel announces it to
+
+[37:01](https://youtu.be/z7vHJ6sszsE?t=2221) the people to the inhabitants of the heavens that Allah loves so and so so love him he tells Jibreel I love so and so so love him and then Jibreel does the same to the inhabitants of the heavens ثُمَّ يُوضَعُ لَهُ الْقَبُولُ فِي الْأَرْضِ and then the Prophet said and then
+
+[37:18](https://youtu.be/z7vHJ6sszsE?t=2238) what's more is that acceptance Acceptance will be placed for him on the earth, meaning in the hearts of believers, believers will feel a fondness and affection for such a person as a result of Allah loving that person. And it's known in his lifetime.
+
+[37:36](https://youtu.be/z7vHJ6sszsE?t=2256) And Thumma here doesn't mean after a long time because, you know, he could be dead by then, right? But the point of the hadith is like we don't know when, you know, when Allah mentions this to Jibreel and when Jibreel mentions this, we don't see that. but what we can see is acceptance in people's hearts in the hearts of believers on earth and that's the point of the actual hadith so it says so this would azilla from it doesn't mean dhalil in the sense of the humiliated rather it means humble so if you just imagine someone who is humiliated how is he going to be around the person who's dominating him something you know is going to cower and in the sense that it's metaphorical
+
+[38:21](https://youtu.be/z7vHJ6sszsE?t=2301) for to show just how humble they are that the believers in the way they are with each other it's not an attitude of i'm better than you know it's humble right and you know service is a hallmark of the believers you know we saw this in the ulama and the mashayikh and we see this you know in in people people who only know enough to pray.
+
+[38:43](https://youtu.be/z7vHJ6sszsE?t=2323) And we see this, like, you know, there are many stories of, you know, the true inheritors of the Prophet ﷺ, you know, like major scholars, they would, the students and everyone else would be in a mosque for some, you know, event or maulid or something.
+
+[39:01](https://youtu.be/z7vHJ6sszsE?t=2341) These people would be outside arranging the sandals and, you know, just their humility. and didn't do this for a show it's because that's how they felt that you know I should do this this is what they felt their rank was right even though they were tremendous in the sight of Allah there was one of the greatest scholars of Tajweed and Qiraat in Damascus and for many years what he would do is like when there were big events he'd just go around with a jug and a cup and you know it's hot in the mosque So he'd just be pouring water for people and giving it to them So they weren't aggrandizing themselves or taking on airs or anything like this So dhillatin alal mu'mineen, so extremely humble But then there's
+
+[39:46](https://youtu.be/z7vHJ6sszsE?t=2386) also the implication of a word of kindness So it's not just humility but humble and care and affection and kindness Really beautiful Aizzatin alal kafireen, but they're firm and solid and staunch against the enemies who come to harm them them, or who are opposed to them.
+
+[40:06](https://youtu.be/z7vHJ6sszsE?t=2406) As we saw with the Sahaba, Sayyidina Abu Bakr when they said we won't give you any, we won't give you a zakat but we'll keep praying and Umar wanted to, initially Umar was saying well let's accept that from them and Abu Bakr said no, right, no, he refused to accept it.
+
+[40:27](https://youtu.be/z7vHJ6sszsE?t=2427) And so the Sahaba had this quality. quality do they struggle they struggle and strive in the way of allah that said either verbally or through action or in militarily and they don't fear any criticism from any critic any criticism in any way shape or form is presented uh and from any particular critic whether he's someone someone high in the sight of people or someone low in the sight of people, whether his criticism
+
+[41:05](https://youtu.be/z7vHJ6sszsE?t=2465) is warranted, well it won't be warranted because the whole verse is saying that they'll go and do the right thing, so criticism of the right thing is wrong, but they're not afraid of it, they're not afraid of it, why? Because that love that they have for Allah dominates It's everything.
+
+[41:24](https://youtu.be/z7vHJ6sszsE?t=2484) La yaqafoona lawma tala'im And there were scholars like this in the past. You look at the biographies of some of the Hanafi scholars, you know, so and so the shaheed and so and so the shaheed, they just went to the rulers and said, you know what, you're wrong. What you're doing here is injustice.
+
+[41:42](https://youtu.be/z7vHJ6sszsE?t=2502) Imam al-Nawawi wrote strongly worded letters to the rulers, right? At a time when the ruler could have just sent, you know, a few soldiers and made him disappear. But no, they just said it, right? ذَٰلِكَ That high, tremendous rank of being loved by Allah, loving Allah, having these qualities of humility and kindness and strength and firmness in the way of God, and not fearing any critic.
+
+[42:12](https://youtu.be/z7vHJ6sszsE?t=2532) ذَٰلِكَ فَضْلُ اللَّهِ It's a tremendous generosity and bounty from Allah. in excess of what we deserve, right? From the word for ziyadah, excess. He gives it to whoever he wants, right?
+
+[42:29](https://youtu.be/z7vHJ6sszsE?t=2549) And so it's attainable for those who seek to please him, right? It's very attainable. So who are these people? And Allah, the Supreme King is vast. So here in some situations you can translate this as is infinite.
+
+[42:47](https://youtu.be/z7vHJ6sszsE?t=2567) Allah is infinite in knowledge, infinite in generosity.
+
+[42:52](https://youtu.be/z7vHJ6sszsE?t=2572) There's no limit to what He can give, subhanahu wa ta'ala. You know, as they say, Allah has only created the akhirah and paradise for us to reward us in, because what He wants to give us won't fit in this life. The last person to come out of hell will have his own space in paradise will be ten times the size of earth.
+
+[43:11](https://youtu.be/z7vHJ6sszsE?t=2591) Where would you fit that on earth? Let alone how how long it lasts and everything else. Alim, and he knows, he knows who is true in his heart in wanting to serve him. He knows who is, you know, who the hypocrites are and who have left and why they've left, right? This is, you know, what the verse is saying.
+
+[43:29](https://youtu.be/z7vHJ6sszsE?t=2609) So who is it referring to? Some of the ulama say it's referring to Sayyidina Abu Bakr
+
+[43:34](https://youtu.be/z7vHJ6sszsE?t=2614) and Umar and the Sahaba. Others say it's referring to a group from Yemen. There's a hadith where the Prophet, he referred to this and he pointed to Abu Musa al-Ash'ari he said they are this man's people which is also possible it's also very very possible I'm not negating it but Sayyidun Tawiyy has an excellent view that it's anyone who has these qualities and these descriptions fit in any time and at the foremost of that group would be Abu Bakr and Umar and Abu Musa and his people رضي الله تعالى عنهم أجمعين So may Allah make us of these people who he loves and who love him and
+
+[44:19](https://youtu.be/z7vHJ6sszsE?t=2659) give us all these other beautiful qualities Let's stop here وصلى الله على سيدنا محمد وعلى آله وصحبه وسلم والحمد لله رب العالمين

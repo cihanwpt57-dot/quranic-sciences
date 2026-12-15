@@ -1,0 +1,50 @@
+{
+  "title": "ad-Daqa'iq al-Muhkama fi Sharh al-Muqaddima (Shaykh Ayman Suwaid)",
+  "title_ar": "الدقائق المحكمة في شرح المقدمة",
+  "teacher": "Shaykh Ayman Suwaid",
+  "playlist": "https://www.youtube.com/playlist?list=PL5CF688ECD20085C4",
+  "language": "ar",
+  "description": "Arabic lessons of Dr. Ayman Rushdi Suwaid on ad-Daqa'iq al-Muhkama fi Sharh al-Muqaddima of Shaykh al-Islam Zakariyya al-Ansari, the commentary on the tajwid poem al-Muqaddima al-Jazariyya of Ibn al-Jazari (YouTube channel tammam37). 14 sessions of 1-1.5 h, about 17.8 hours. A different course from his 81-part explanation of al-Jazariyya (series Jazariyya/Shaykh Ayman Suwaid).",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/ad-Daqa'iq al-Muhkama/Shaykh Ayman Suwaid"
+  },
+  "notes": [
+    "Not transcribed here: Whisper run by Cihan (github.com/cihanwpt57-dot/daqaiq-al-muhkama-ayman-suwaid, commit fefda77) on Modal, NVIDIA L4, faster-whisper large-v3, float16, language ar, beam 5, word timestamps, no VAD, condition_on_previous_text off, no prompt or hotwords: the same settings as this repo's own runs. His raw data with word timestamps is in Proton Drive; the transcripts in Whisper/ were written from it with this repo's own writer (2026-12-11). See the Processing Log.",
+    "Recordings: downloaded on 2026-12-11 with yt-dlp (mp3, --audio-quality 5) under the transcripts' names, then shrunk to 64 kbps mono (scripts/shrink_mp3.py); validate.py found every recording's length equal to the raw data, so they are the audio Cihan transcribed.",
+    "File names are the session numbers (the YouTube titles are all alike). Topics were set by Claude from how often the chapter terms of al-Jazariyya occur in each transcript, not read through or checked by listening. Unreviewed machine output."
+  ],
+  "topics": {
+    "1": "Introduction: Ibn al-Jazari, the opening of the poem and of the commentary",
+    "2": "Introduction (continued): Ibn al-Jazari and the commentary",
+    "3": "The science of tajwid; makharij and sifat in outline",
+    "4": "Makharij of the letters",
+    "5": "Makharij (end); sifat: hams, jahr, shidda, rikhwa",
+    "6": "Sifat: qalqala and the remaining sifat",
+    "7": "Chapter on tajwid: its obligation, lahn",
+    "8": "Tafkhim and tarqiq: the isti'la' letters, the ra's",
+    "9": "Chapter of cautions: the lams; dad and za'",
+    "10": "Nun and mim sakina, tanwin: idgham, ikhfa'",
+    "11": "Chapter on madd",
+    "12": "Madd (end); waqf and ibtida'",
+    "13": "Waqf and ibtida'; maqtu' and mawsul",
+    "14": "Hamzat al-wasl; conclusion"
+  },
+  "youtube_ids": {
+    "1": "3-OX9w3WdCI",
+    "2": "wrsAkUB-mBI",
+    "3": "yVWQjDDoMCs",
+    "4": "7yjaRkMl5FA",
+    "5": "b2ir3ukJBKM",
+    "6": "y9wXxAW5HX8",
+    "7": "OqQIRYVrPeE",
+    "8": "3ti_m0WCArE",
+    "9": "RbTDh-kD2eY",
+    "10": "wGypTG6g8yU",
+    "11": "DYMWuWc09tQ",
+    "12": "CX0Pwij_1jA",
+    "13": "mdan06u16Nk",
+    "14": "hamotV3qcPg"
+  },
+  "lesson_total": 14
+}

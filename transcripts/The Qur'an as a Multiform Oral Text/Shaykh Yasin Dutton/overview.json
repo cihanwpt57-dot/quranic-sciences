@@ -1,0 +1,24 @@
+{
+  "title": "The Qur'an as a Multiform Oral Text and the Utility of Early Manuscripts (lecture)",
+  "title_ar": "",
+  "teacher": "Shaykh Yasin Dutton",
+  "playlist": "https://youtu.be/KLi3F7jTAtA",
+  "language": "auto",
+  "description": "English lecture by Yasin Dutton (YouTube channel The Maydan AVACGIS GMU, George Mason University, uploaded 2018-08-03, 5:03:32) on the Qur'an as a multiform oral text, the seven ahruf and the readings (qira'at), and what early Qur'an manuscripts show about them. 1 recording.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/The Qur'an as a Multiform Oral Text/Shaykh Yasin Dutton"
+  },
+  "notes": [
+    "Academic lecture, not a fiqh authority: Yasin Dutton is a Maliki-oriented academic (Edinburgh, Cape Town, Oxford). His written argument on the topic: 'Orality, Literacy and the \"Seven Ahruf\" Hadith', Journal of Islamic Studies 23/1 (2012), not in this repo.",
+    "Whisper large-v3, without VAD and without hotwords, language auto (English with Arabic quotations). Unreviewed machine output; Arabic terms and quoted readings are likely garbled.",
+    "The video has no description or chapters; audio is present over the whole 5 hours (no long silences at -45 dB), what parts are talk, questions or breaks was not checked by listening.",
+    "File name and topic set by hand from the YouTube title (2026-12-11); the title 'Shaykh' was chosen by Claude (the Lamppost channel calls him so), YouTube titles call him Professor."
+  ],
+  "topics": {
+    "1": "Lecture: the Qur'an as a multiform oral text, the seven ahruf and qira'at, early manuscripts"
+  },
+  "youtube_ids": {
+    "1": "KLi3F7jTAtA"
+  }
+}

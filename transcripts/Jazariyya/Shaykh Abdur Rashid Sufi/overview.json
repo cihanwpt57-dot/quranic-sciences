@@ -1,0 +1,41 @@
+{
+  "title": "Sharh al-Muqaddima al-Jazariyya (Shaykh Abdur Rashid Sufi)",
+  "title_ar": "شرح متن الجزرية",
+  "teacher": "Shaykh Abdur Rashid Sufi",
+  "playlist": "https://www.youtube.com/playlist?list=PLP3ke6jz11_AQiy1iYiK7gLJ3kdzX17IX",
+  "language": "ar",
+  "description": "Arabic explanation of the tajwid poem al-Muqaddima al-Jazariyya of Imam Ibn al-Jazari by Shaykh al-Muqri' Abdur Rashid Sufi, recorded in a mosque (YouTube channel Islamweb). 10 recordings, about 11.5 hours.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/Jazariyya/Shaykh Abdur Rashid Sufi"
+  },
+  "notes": [
+    "Not transcribed here: Whisper run by Cihan (github.com/cihanwpt57-dot/jazariyya-abdur-rashid-sufi, commit 5418d31) on Modal, NVIDIA L4, faster-whisper large-v3, float16, language ar, beam 5, word timestamps, no VAD, condition_on_previous_text off, no prompt or hotwords: the same settings as this repo's own runs. His raw data with word timestamps is in Proton Drive; the transcripts in Whisper/ were written from it with this repo's own writer (2026-12-11). See the Processing Log.",
+    "File names are the YouTube titles (lesson numbers only). Topics were set by Claude from how often the chapter terms of al-Jazariyya occur in each transcript, not read through or checked by listening. Unreviewed machine output."
+  ],
+  "topics": {
+    "1": "Introduction: the science of tajwid and the opening of al-Jazariyya",
+    "2": "Makharij of the letters",
+    "3": "Makharij (end); sifat: hams and jahr",
+    "4": "Sifat: isti'la', qalqala and the other sifat",
+    "5": "Chapter on tajwid; the ra's",
+    "6": "The ra's and the lams; the isti'la' letters",
+    "7": "Dad and za'",
+    "8": "Mim sakina, nun sakina and tanwin, ikhfa'; madd",
+    "9": "Madd; waqf and ibtida'; maqtu' and mawsul",
+    "10": "Waqf; hamzat al-wasl; conclusion"
+  },
+  "youtube_ids": {
+    "1": "DtUGlD5yAiY",
+    "2": "4xQk-s3DG5A",
+    "3": "ZA6Igp3uCcE",
+    "4": "VEpa0Lw6U4M",
+    "5": "hXA6RgeKxK4",
+    "6": "-RwhBzS7LEI",
+    "7": "ClR8z4RTslU",
+    "8": "dlRj9tVYDI0",
+    "9": "0XPVSuEuq28",
+    "10": "AjGWf4VYfdA"
+  },
+  "lesson_total": 10
+}

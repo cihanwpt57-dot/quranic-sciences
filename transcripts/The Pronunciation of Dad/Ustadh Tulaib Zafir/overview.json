@@ -1,0 +1,23 @@
+{
+  "title": "The Issue of the Pronunciation of Ḍād: The Rakhwa Problem (lecture)",
+  "title_ar": "",
+  "teacher": "Ustadh Tulaib Zafir",
+  "playlist": "https://youtu.be/qu35j6Nj-Pk",
+  "language": "auto",
+  "description": "English lecture (YouTube channel Tulaib Zafir, 2:11:51, 2022-11-02) on the pronunciation of the letter ḍād in Qur'an recitation and tajwid, the centuries-old dispute whether it is rikhwa (with continuous flow, close to ẓā') or not. 1 recording.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/The Pronunciation of Dad/Ustadh Tulaib Zafir"
+  },
+  "notes": [
+    "Tajwid, not fiqh. The video description names as further reading the treatises of Qari Ubaydullah al-Afghani (Arabic), Qari Muhammad Sharif Lahori (Urdu) and Sajiqli Zada (Arabic).",
+    "Whisper large-v3, without VAD and without hotwords, language auto (English with Arabic terms and recitation). Unreviewed machine output; letter names and recited examples are likely garbled.",
+    "File name and topic set by hand from the YouTube title (2026-12-11); the title 'Ustadh' was chosen by Claude, the video does not give one."
+  ],
+  "topics": {
+    "1": "Lecture: the pronunciation of ḍād in tajwid, the rakhwa problem"
+  },
+  "youtube_ids": {
+    "1": "qu35j6Nj-Pk"
+  }
+}

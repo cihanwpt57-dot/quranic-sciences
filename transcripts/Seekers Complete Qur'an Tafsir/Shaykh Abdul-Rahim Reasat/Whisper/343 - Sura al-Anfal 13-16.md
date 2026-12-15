@@ -1,0 +1,157 @@
+# 343 - Sura al-Anfal 13-16
+
+[00:14](https://youtu.be/UY9lMbT98vQ?t=14) As-salāmu ʿalaykum wa-rahmatullāhi wa-barakātuh, my dear friends, I pray you all well, let's
+
+[00:46](https://youtu.be/UY9lMbT98vQ?t=46) In the name of Allah, the Entirely Merciful, the Especially Merciful. Alhamdulillahi Rabbil Alameen. Allahumma salli ala Sayyidina Muhammadin salatan Tufrihuhu wa tusaiduhu wa turdihi Wajzihi biha anna maahu ahluhu Ya arhaman rahimin wa alihi wa salim Allahumma zidna wa la tanqusna Wa akrimna wa la tuhinna Wa a'atina wa la taharimna wa aathirna Wa la tuathir alayna wa ardina Wa ardu anna ya kareem So, Alhamdulillahi Rabbil Alameen
+
+[01:21](https://youtu.be/UY9lMbT98vQ?t=81) we were looking at the battle of Badr and the fallout of the battle of Badr and the great events that happened Allah sending the angels to aid and support the believers Allah sending down the rain so they could have water, so they could wash
+
+[01:41](https://youtu.be/UY9lMbT98vQ?t=101) Allah casting great fear and terror into the hearts of the disbelievers who were a larger army, better equipped equipped, and you know, if you were to look at it on the level of means, you know, what means did they have at their disposal, you know, they were, you know, more likely to win.
+
+[02:00](https://youtu.be/UY9lMbT98vQ?t=120) But the matter is that Allah, God, Allah subhanahu wa ta'ala is in control of everything. So he said to the believers, you know, that he promised them either the caravan that Abu Sufyan was leading, or the army that did have a victory in one of those two situations.
+
+[02:16](https://youtu.be/UY9lMbT98vQ?t=136) And we looked at how the believers wanted the easier of the two matters, but Allah wanted the greater of the two matters. And this was an initial punishment, as we'll see today. This was an initial punishment for Quraysh for their years of opposing Allah and opposing the Messenger and harming the believers just because of their faith.
+
+[02:41](https://youtu.be/UY9lMbT98vQ?t=161) right so it was it was the eventual and initial humiliation that they got right so you host them will jump away well Luna double as we see in Surat Al Qamar Allah Subhanahu Wa Ta'ala said that the group this group Quraysh in this said you're not new Jimmy on Montessori we're all one group on being a baby we help each other you know and you know we're supporting each other and then so Allah said so that group will be defeated and they'll turn their rear ends and you know flee and that's exactly what happened so this is this is what happened so Allah subhanahu wa ta'ala comments on
+
+[03:27](https://youtu.be/UY9lMbT98vQ?t=207) all that was done the angels coming the strengthening the angels supporting them sorry the angel strengthening or supporting the believers we discussed all of this in the past there is actually something I did touch on in the past and there's a there's a discussion amongst the ulama did the angels fight or not some of the ulama have said Allah knows best and they don't comment there's two of the main positions some said that no the angels were sent just as in order to support the believers that the believers knowing that the angels are there with us and others said no they did actually fight and so the strongest position is that the angels were there mainly for support completely
+
+[04:12](https://youtu.be/UY9lMbT98vQ?t=252) for support to strengthen the resolve of the of the believers but a few of them did take part in in actual fighting there are narrations um you know some of the ulama have questioned a certain number of the narrations but there are some narrations that do indicate that the angels did fight and you know a couple of angels fighting here and there and and and helping the believers doesn't negate the the general fact that they were sent mainly to to provide you know support for the believers and not to actually engage in combat themselves you know so i mean the thousands of angels had they came to fight then there would there would have been no one of the enemy left.
+
+[04:54](https://youtu.be/UY9lMbT98vQ?t=294) So it's clear they didn't all fight. And then there are some narrations that some did. So, you know, this is a sound disposition that there was some fighting from the angels, but they were mainly there to strengthen us about the believers. Okay.
+
+[05:13](https://youtu.be/UY9lMbT98vQ?t=313) So the next verse is, ذَٰلِكَ بِأَنَّهُمْ شَاقُوا اللَّهَ وَرَسُولَهَ وَمَنْ يُشَاقِقِ اللَّهَ وَرَسُولَهُ فَإِنَّ اللَّهَ شَدِيدُ الْعِقَابَ This is because they defied Allah and His Messenger And whoever defies Allah and His Messenger صلى الله عليه وسلم They know that Allah is surely severe in punishment Okay So let's look at this He says ذَٰلِكَ ذَٰعْت Right right that matter so it's pointing to something high and significant right what is he talking about you know allah sending help to the believers in the various forms the rain the support the comfort that they they felt the ease they felt you
+
+[05:59](https://youtu.be/UY9lMbT98vQ?t=359) know on the eve of battle normally people uh you know can't sleep for example but they felt at ease you know um They slept, the angels were sent And the fear that was cast into the hearts of the disbelievers All of that was done to support the believers But it was done against the disbelievers None of this was in the favor of the disbelievers Why?
+
+[06:26](https://youtu.be/UY9lMbT98vQ?t=386) بِأَنَّهُمْ شَاقُوا اللَّهَ رَسُولَهَا This is an interesting word
+
+[06:35](https://youtu.be/UY9lMbT98vQ?t=395) so the root of it is shiq which is like one half of something you could say shiqahu like he split something so a shiqaq is a very strong letter with a qaf very strong plus with two back to back
+
+[06:53](https://youtu.be/UY9lMbT98vQ?t=413) so a shiq is one half or one side of something and so shiqaq is when there is an opposition Opposition. So he has translated it as defied, but it means they opposed. They put themselves in one camp, which is exactly opposite and as far away as possible, you know, like just the opposite of the other camp.
+
+[07:14](https://youtu.be/UY9lMbT98vQ?t=434) So, they got that, that they opposed Allah and His Messenger. And Imam al-Biqa'i has a really interesting explanation here. If you look at the two verbs, this is past tense,
+
+[07:40](https://youtu.be/UY9lMbT98vQ?t=460) and then later next
+
+[07:43](https://youtu.be/UY9lMbT98vQ?t=463) and the next is where it's separated the two qafs are separated whereas in the past tense so in the present tense present and future tense the two qafs are separated but in the past tense they're merged and this idgham, this merging The verb has, it's still strong because of the nature of the root word, but its sound and its impact isn't as strong as it is when it's separated.
+
+[08:16](https://youtu.be/UY9lMbT98vQ?t=496) Just listen to the sound. ذَلِكَ بِأَنَّهُمْ شَاقُوا اللَّهَ Right? شَاقُوا اللَّهَ Compared to أُمَنْ يُشَاقِقِ اللَّهَ The separation gives it an extra strength in meaning. So, Imam al-Biqa'i says, what's being done here is that the punishment they got was because of the opposition up until that point.
+
+[08:50](https://youtu.be/UY9lMbT98vQ?t=530) And the opposition mainly in Mecca was verbal abuse. Yes, some of the believers got tortured, but it wasn't as intense and as strong in the context of them opposing the Prophet and doing anything they could to try to end the message of the Prophet.
+
+[09:16](https://youtu.be/UY9lMbT98vQ?t=556) It wasn't that intense in Mecca. After the Hijrah, it intensified. So Imam al-Biqa'i says that, he's saying that they got this because they opposed Allah. And the weaker version of this verb is used to show that because they were doing it, you know, it wasn't overt, they were doing it in a more restrained manner, that's why that verb was used.
+
+[09:47](https://youtu.be/UY9lMbT98vQ?t=587) But it still was opposition to Allah and His Messenger, so that's why they got this. But then he mentions a general rule وَمَنْ يُشَاقِقِ اللَّهَ وَرَسُولَهُ And whoever opposes Allah and His Messenger Is placed in a present tense form So it's a general rule And given that it's a general rule There's a way out of it as well So whoever chooses to oppose Allah and His Messenger Then he'll have a severe punishment Why?
+
+[10:16](https://youtu.be/UY9lMbT98vQ?t=616) فَإِنَّ اللَّهَ شَدِيدُ الْعِقَابِ Because Allah's punishment punishment, Allah is one who punishes intensely, we look at this. So, but then, so whoever does this, but then whoever doesn't do this, whoever repents and stops doing this and changes his ways, they don't get this intense punishment, right?
+
+[10:37](https://youtu.be/UY9lMbT98vQ?t=637) And so there's, you know, there's an opening of the door of repentance and, you know, if they repented and turned back to to Allah, or turned to Allah, and those who accepted Islam, everything was wiped away, you know, there's a big difference between the punishment of those who opposed the Prophet after the Hijrah, there's a big difference between that punishment and the one that they would have got otherwise before him.
+
+[11:06](https://youtu.be/UY9lMbT98vQ?t=666) That's how Imam ibn al-Bukhari puts it, it's a very nuanced and deep understanding.
+
+[11:13](https://youtu.be/UY9lMbT98vQ?t=673) Because be The reason why Allah the supreme ultimate king The true God The true deity The only one who deserves worship Who sent this revelation for their guidance They opposed him and his messenger Right
+
+[11:32](https://youtu.be/UY9lMbT98vQ?t=692) Then whoever opposes Allah and his messenger Then they get an intense punishment Why? Because Because Allah is intense in punishing, meaning the Iqab is a punishment for something which comes after it, from Aqiba to come after.
+
+[11:49](https://youtu.be/UY9lMbT98vQ?t=709) So it's a punishment as a result of people's actions. And Shadeed, literally Shadda is like to clench your fist, you know, to squeeze something in your palm. Allah's punishment is intense and severe because the action is intense and severe, right?
+
+[12:07](https://youtu.be/UY9lMbT98vQ?t=727) The action is heinous, you know, opposing the true message that God has sent and opposing his messengers. So because of that, you know, the punishment is intense. So then he says,
+
+[12:25](https://youtu.be/UY9lMbT98vQ?t=745) ذَلِكُمْ So that matter, once again speaking, let's read it. ذَلِكُمْ فَذُوقُوهُ وَأَنَّ لِلْكَافِرِينَ عَذَابَ النَّارِ that worldly punishment is yours so taste it then the disbelievers will suffer the torment of the fire so the first thing this verse is doing
+
+[12:49](https://youtu.be/UY9lMbT98vQ?t=769) is that it's telling the disbelievers that this intense punishment that they're going to get is talking about a punishment here in this life because whatever Allah is waiting for them in the Akhirah is much more intense And that's the nature of things.
+
+[13:06](https://youtu.be/UY9lMbT98vQ?t=786) In the dunya, in this life, whilst there's an opportunity to stop, to change, to repent, to mend their ways, Allah's punishment, it may be severe, but it's not the full whack. It's not as intense as it could be, because that's safe for the akhirah, where there's no repentance and they've made their decisions and they're stuck by them until the end of their lives, so therefore they get the full thing.
+
+[13:31](https://youtu.be/UY9lMbT98vQ?t=811) so here it's still intense but there's a way out for them they can repent and change so then he says ذَلِكُمْ so it's similar to the demonstrative pronoun ذَلِكَ but here it's talking in the plural ذَلِكُمْ and usually this is used to refer to a group of people so the address is directed at instead of saying ذَلِكَ ذَ is what you're pointing at And then the laam is to get you to, you know, the person you're addressing in the word So when you're saying dhalika, you're saying that, you, that, you, or you, that Almost like that, right?
+
+[14:16](https://youtu.be/UY9lMbT98vQ?t=856) And dhalikum is for the plural But then some of the ulama said that there are other functions of this It points to multiple matters So he's addressing the disbelievers that the iqab, the intense punishment, and then the angels being told to strike their necks and their fingers and the intense fear and, you know, those who were killed at Badr and those who were captured and taken as prisoners at Badr.
+
+[14:47](https://youtu.be/UY9lMbT98vQ?t=887) all of that was because of, you know, their own actions, right? And so, yes,
+
+[14:58](https://youtu.be/UY9lMbT98vQ?t=898) Imam Sayyidun Tawi, he says, you know, he's talking about the, you know, those who were killed for fighting the believers at Badr, those who were captured,
+
+[15:12](https://youtu.be/UY9lMbT98vQ?t=912) the punishment that was suited their crimes, you know, the defeat, and they thought they were high and mighty and no one can oppose us in the Arabian Peninsula. And then they were humiliated because of their disbelief, their idolatry, their rejection, their stubbornness.
+
+[15:29](https://youtu.be/UY9lMbT98vQ?t=929) So he says, ذَلِكُمْ فَذُوقُوهُ So, taste it. Taste is an interesting use of the word because compare tasting something to having a full meal. You know?
+
+[15:46](https://youtu.be/UY9lMbT98vQ?t=946) someone's you know cooking some soup or something and you just have a little spoonful of it just to see is there enough salt compared to you know you're hungry and you sit down and you have a bowl or two of the soup and you know compare the difference in satiation to just the tasting of it on your tongue so he's saying that the intensity of the severity of this punishment in the dunya that they got, that Quraysh got, despite its severity is still just a taste compared to the real, the full thing that they would get in the akhirah.
+
+[16:23](https://youtu.be/UY9lMbT98vQ?t=983) Also dhawq taste is also quite, it's a nuanced sense, right?
+
+[16:31](https://youtu.be/UY9lMbT98vQ?t=991) So it's very interesting. So it may be less than what's in the akhirah, but it doesn't mean that it's insignificant. That's why it's even even used in the context of the akhira, dhuq innaka anta al-aziz al-kareem, you know, the angels say this mockingly to people in the hellfire, so, because compare, you know, compare touch, touch is, you know, a tactile sense, when you touch something, you can feel, you can feel the hardness of it, depending on the pressure you apply, you can feel how smooth or rough or you know the bumps on the surface and you can feel the heat right and the warmth of it so taste has all of these right
+
+[17:17](https://youtu.be/UY9lMbT98vQ?t=1037) you know you can distinguish between say when you're eating pasta or you know when there's a bone in your mouth you know from something you're biting on you can taste distinguish between the heat and you know the different sensations you can also taste the the flavors and you know the sweet sour you know spicy bland all of these different flavors that you get and you know sometimes you get many flavors coming through right so it's it's it's it's a it's a beautiful choice of word to express this meaning that you know here feel it fully this punishment experience it fully in all its ways and all those capacities that it came to them you know, here, taste
+
+[18:02](https://youtu.be/UY9lMbT98vQ?t=1082) it, right?
+
+[18:06](https://youtu.be/UY9lMbT98vQ?t=1086) And then he says, And the disbelievers, those who know the truth, and they cover it up and they reject it, right? From cover to cover, something up, which is also telling us why they're getting the punishment, because they're doing this.
+
+[18:22](https://youtu.be/UY9lMbT98vQ?t=1102) They know the truth, they've recognized it, and then they're still covering it up. And they're going to have the punishment of the fire, Which is not something that anyone could bear It's just unbearable So Allah protect us And then the verse So Imam al-Biqai says that the next verse now Is not talking to those who are pretending to be believers On the side of the Muslims But it's also, you know It can also be a general address to the believers
+
+[18:56](https://youtu.be/UY9lMbT98vQ?t=1136) To remain firm, you know You know, you have the angels supporting you, but still be firm.
+
+[19:05](https://youtu.be/UY9lMbT98vQ?t=1145) You could say, let's look at the verse and explain it. It says, Ya ayyuhal ladhina amanu, idha laqitumul ladhina kafaru zahfan, fala tuwalluhumul adabar. O believers, when you face disbelievers in battle, never turn your backs on them So some of the ulama said that this verse was revealed before the battle
+
+[19:29](https://youtu.be/UY9lMbT98vQ?t=1169) Because this was the first major battle and the Prophet sallallahu alayhi wa sallam was with them So he revealed, Allah subhanahu wa ta'ala revealed it according to one position To give the believers a clear understanding what's expected of them Be firm, be strong, be steadfast and don't flee Others have said that it was revealed with the person In the whole context of the surah With the surah in its entire context And it's a command from that point onwards To whoever it may apply to in any time or place And so he's saying If you believe, do this If you believe, then inculcate within yourself even oppose you
+
+[20:14](https://youtu.be/UY9lMbT98vQ?t=1214) know work on opposing your instincts to flee at times right you know inculcate this bravery inside yourself you know when it comes to fighting in the way of God be firm and be resolute and so this is what he was saying to the sahaba and i mean it's
+
+[20:42](https://youtu.be/UY9lMbT98vQ?t=1242) so so the reason why this command is being given was you know they have the support you know there they had the support of the angels and it's it's it's to show that look victory isn't through your efforts victory is from allah but on the human level of means the means have to be taken and those means are being firm and strong and resolute so you know this is why one of the duas of the prophet allah he sought refuge from you know intense worry and sadness
+
+[21:26](https://youtu.be/UY9lMbT98vQ?t=1286) and he sought refuge from
+
+[21:30](https://youtu.be/UY9lMbT98vQ?t=1290) incapacity, being unable to do something and laziness
+
+[21:35](https://youtu.be/UY9lMbT98vQ?t=1295) and he sought refuge from cowardice and miserliness and they're both related because cowardice is not being able to stand up and be firm when you need to A miserliness is that But when it comes to giving money Or not being able to do so So this is what he's saying
+
+[21:55](https://youtu.be/UY9lMbT98vQ?t=1315) So he says
+
+[22:01](https://youtu.be/UY9lMbT98vQ?t=1321) And the rest of the dua Being overwhelmed by debt Or overwhelmed by men So he says
+
+[22:13](https://youtu.be/UY9lMbT98vQ?t=1333) When you meet In battle When you meet those who disbelieve, those of you who have believed and then have remained firm on that. When you meet those who have disbelieved, so they disbelieve and they remain firm on that.
+
+[22:31](https://youtu.be/UY9lMbT98vQ?t=1351) Zahpan, right, so Zahpan, it's referring to them when you meet the enemy, even if they're in a large group, a much larger army, right, and there are some of the ulama I've talked about, you know, fleeing a battle, if it's less than double your size, you can't flee, and some of the others have said, yes, you can, you know, you can flee.
+
+[22:59](https://youtu.be/UY9lMbT98vQ?t=1379) can retreat. There is a discussion on this. But Zahf, and let's explain this. So Zahf, some of the ulama will explain it as Habu. Habu is crawling like a baby will crawl, right, on his hands and knees. But Zahf, as Abu Saud and others have explained it, is the way a child moves while sat on his bottom, right?
+
+[23:22](https://youtu.be/UY9lMbT98vQ?t=1402) So a baby, when he just learns to sit up and And then to move forward, he'll kind of drag himself along to go towards a particular direction. So he's dragging himself along. And this is a description. So it's slow and methodical movement.
+
+[23:42](https://youtu.be/UY9lMbT98vQ?t=1422) It's a description of seeing a large army in front of you. And so although it's one unit, this large army, it seems like parts of it are moving. is um it's like the movement is in waves right hence the staged you know even though they may be coming at you at speed you know marching speed but if looking at it from a distance you know you see because you can't get complete unity right so you see one part move moving and then it seems like the other part of moving and you know it's the staged waved uh movement in waves and so he He's described that, and this only really happens when the army is huge.
+
+[24:23](https://youtu.be/UY9lMbT98vQ?t=1463) So even if there's a large army, when you meet the enemy,
+
+[24:30](https://youtu.be/UY9lMbT98vQ?t=1470) when there's this large army,
+
+[24:34](https://youtu.be/UY9lMbT98vQ?t=1474) then don't turn your rears to them, right? He doesn't use the word bak, dhuhoor, baks, right? He uses the word for a person's bottom. And that's to express, I mean, it's perfectly polite and it's not an inappropriate language in the Arabic language.
+
+[24:55](https://youtu.be/UY9lMbT98vQ?t=1495) But the word particularly used for a person, riyah, is used to express that this action is inappropriate, it's not good. This coward in this situation is not what a believer should accept from himself.
+
+[25:11](https://youtu.be/UY9lMbT98vQ?t=1511) right and so but there are a couple of situations that you know which discussed in the next verse why why is this not allowed because you know battles are intense situations and although I can't say I've ever been in one right and the point is that the very intense situations life or death you know it can he can mean and sometimes if one person you know retreats uh others may see him others may only be there because of him and then if he retreats then you know others lose heart and then they'll start moving away and it's it's usually things like this
+
+[25:56](https://youtu.be/UY9lMbT98vQ?t=1556) that can turn the tide of a battle like we saw at the battle of uhud you know the disbelievers initially started fleeing why one or two people But I'll forget this, I'm not staying here And they run off, then everyone turns around and runs So it's like that So he said, don't turn your backs on them
+
+[26:17](https://youtu.be/UY9lMbT98vQ?t=1577) So he says وَمَنْ يُوَلِّهِمْ يَوْمَئِذٍ دُبُرَهُ إِلَّا مُتَحَرِّفًا لِقِتَالٍ أَوْ مُتَحَيِّزًا إِلَىٰ فِئَةٍ وَقَدْ بَاءَ بِغَضَبٍ مِّنَ اللَّهِ وَمَأْوَاهُ جَهَنَّمٍ
+
+[26:33](https://youtu.be/UY9lMbT98vQ?t=1593) وَبِئْسَ الْمَصِيرِ And whoever does so on such an occasion Unless it's a manoeuvre Or to join their own troops Will earn the displeasure of Allah And their home will be hell What an evil destination So it says وَمَنْ يُوَلِّهِمْ يَوْمَئِذٍ And on that day On the day of Baal On the day when they're faced with a large army Even though not necessarily Not every Baal is fought in the daytime Arabs generally did fight in the daytime But it's a general reference to time So on that on such an occasion.
+
+[27:05](https://youtu.be/UY9lMbT98vQ?t=1625) And whoever turns his rear to them, whoever flees, إِلَّا مُتَحَرِّفًا لِقِتَالٍ And this you could generally, you could translate it as, unless he's performing a strategic retreat.
+
+[27:27](https://youtu.be/UY9lMbT98vQ?t=1647) treat. So either this spot is not good for engaging in the Baal, so he moves to go to a better spot, or it's a strategy where he moves, so the enemy thinks, oh yes, they fled, but then there's a counter-attack.
+
+[27:49](https://youtu.be/UY9lMbT98vQ?t=1669) So illa mudharrifan li qital, or him aiming, you know, A strategic retreat, you could say. That's probably the best translation.
+
+[27:59](https://youtu.be/UY9lMbT98vQ?t=1679) أو متحيز إلى فئر So حيز, تحيز is to have form, to have a body. Or basically we're saying, or him retreating to a larger group. So because there's greater strength when you're in a larger group as opposed to an individual who could be overwhelmed, surrounded and overwhelmed, which is not as easy when there's a larger group.
+
+[28:28](https://youtu.be/UY9lMbT98vQ?t=1708) faqad ba'a bi ghadab min Allah and Abu Sa'ud says these two points the ba'a and then the ma'wa really profound eloquence so he says so whoever turns his back or backside on them so he's running away so whoever does that then truly without a doubt faqad really highly emphasized then he returns returns with huge anger from Allah.
+
+[28:56](https://youtu.be/UY9lMbT98vQ?t=1736) So the anger is indefinite, it's a huge amount. And then what makes it scarier is that it's from Allah, the Supreme King, right? Having earned his anger and his wrath.
+
+[29:12](https://youtu.be/UY9lMbT98vQ?t=1752) So it's really scary. So because he's turned around to run away, then the word ba'a means to return so he's returning to wherever he came from right that direction and he's returning with the anger of allah and where's the person who's who's going to run away where is he going to he's he wants a refuge he wants shelter he wants to be protected so he says
+
+[29:40](https://youtu.be/UY9lMbT98vQ?t=1780) jahannam and his refuge his place of refuge is jahannam and we've talked about this word on multiple occasions the root word either talks about like a deep well or from jaham you know to frown so it's a place of anger where Allah's anger is manifested so he turns to run back run away shows his back to them his rear to them so as he's going back he's returning with the anger of Allah and where is he going to?
+
+[30:11](https://youtu.be/UY9lMbT98vQ?t=1811) somewhere to seek refuge and the place of refuge he gets is Jahannam very eloquently very scary right you know it's one of the verses that you know it's it's one of the kabair you know one of the enormities for a person to do this right and um and you know it happened you know in some of the sometimes the logical thing to do is um a strategic retreat and some of the did this and then they felt guilty about it and like one of them went to the prophet and he said no you've come to me i'm your fear i'm your group um you know like the verse in the case too so he either a strategic retreat or going to a larger group he said i'm your group and the same thing happened with someone
+
+[30:56](https://youtu.be/UY9lMbT98vQ?t=1856) at the al-qadisi one of the battles in the time of said no more and said no more said something similar to him and so this is what he says and so you know it's it's it's a kabira it's an enormity for someone to do this you know to remain firm and resolute this is something where what the whole point of you know this surah is as we talked about in the theme that victory only comes from allah and so be firm and be resolute in that situation he was saying to the sahaba so let's stop here and we'll continue from this point inshallah wa sallallahu ala sayyidina muhammadin wa ala alihi wa sahbihi wa sallam walhamdulillahi rabbil alameen

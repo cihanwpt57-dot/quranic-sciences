@@ -1,0 +1,35 @@
+{
+  "title": "Mukhtasar al-Itqan fi 'Ulum al-Qur'an",
+  "title_ar": "مختصر الإتقان في علوم القرآن",
+  "teacher": "Shaykh Abd al-Aziz ash-Shahawi",
+  "language": "ar",
+  "description": "8 lessons on Mukhtasar al-Itqan fi 'Ulum al-Qur'an (an abridgement of as-Suyuti's al-Itqan), from the introduction to the end of the book.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/Mukhtasar al-Itqan/Shaykh Abd al-Aziz ash-Shahawi"
+  },
+  "notes": [
+    "Recordings downloaded 2026-12-06 as YouTube videos (ids in the file names) listed in the Telegram channel @shhawe (index post 1031); lesson number = the number in the video title.",
+    "Recordings renamed 2026-12-10 to 'NNN - <topic>' from the YouTube titles (video ids kept in youtube_ids); topics taken from the titles."
+  ],
+  "topics": {
+    "1": "Introduction of the book; encouragement to recite the Qur'an",
+    "2": "Encouragement to recite the Qur'an; the Qur'an and the language of the Arabs",
+    "3": "The Qur'an and the language of the Arabs; the first revealed parts",
+    "4": "The first revealed parts; asbab an-nuzul and the benefits of this science",
+    "5": "Asbab an-nuzul; the qira'at",
+    "6": "The qira'at; the Companions and tafsir",
+    "7": "The Companions and tafsir; styles of the Qur'an",
+    "8": "Styles of the Qur'an to the end of the book"
+  },
+  "youtube_ids": {
+    "1": "gSapQPhJ4dM",
+    "2": "dAEpsElWuSY",
+    "3": "u0AnzUNK0NU",
+    "4": "PIfQlolkgTE",
+    "5": "QpEsPEXSko8",
+    "6": "WdkOxFZSHB8",
+    "7": "T0NF8wWJkJs",
+    "8": "C4Q9Nez5bnU"
+  }
+}

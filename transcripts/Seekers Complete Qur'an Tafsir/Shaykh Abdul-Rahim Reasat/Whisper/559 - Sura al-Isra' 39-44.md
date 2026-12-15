@@ -1,0 +1,167 @@
+# 559 - Sura al-Isra' 39-44
+
+[00:05](https://youtu.be/JejgPIYdyUc?t=5) As-salāmu ʿalaykum wa-rahmatullāhi wa-barakātuh My dear friends, Allah bless you all Let's continue with our look at Surah Al-Isra Okay, Al-Fātiḥah Al-Fātiḥah
+
+[00:18](https://youtu.be/JejgPIYdyUc?t=18) الحمد لله رب العالمين اللهم صلي على سيدنا محمد الحمد لله رب العالمين الرحمن الرحيم مالك يوم الدين إياك نعبد وإياك نستعين Surah Al-Fatihah
+
+[01:02](https://youtu.be/JejgPIYdyUc?t=62) So Alhamdulillahi Rabbil Alameen So after about 20 or so different rulings and injunctions Allah subhanahu wa ta'ala gave us Allah Azza wa Jal highlights all of this and saying this is wisdom, this is pure wisdom Wisdom is something that will benefit you, something that will take you and leave you better than you were before if you apply it
+
+[01:29](https://youtu.be/JejgPIYdyUc?t=89) So he says ذَلِكَ مِمَّا أَوْحَىٰ إِلَيْكَ رَبُّكَ مِنَ الْحِكْمَةِ That, so ذَلِكَ obviously is a demonstrative pronoun That lofty, amazing Those lofty things Are some of, part of the wisdom That your loving Lord has revealed to you وَلَا تَجْعَلْ مَعَ اللَّهِ إِلَٰهًا آخَرًا فَتُلْقَىٰ فِي جَهَنَّمَ مَلُومًا مَدَحُورًا So obviously Allah is addressing the messenger But the message isn't for him Because he would never worship anyone else besides Allah He didn't do that before revelation came And he would never do it after Rather he is being addressed But the real people being intended Are others who hear this message
+
+[02:15](https://youtu.be/JejgPIYdyUc?t=135) So he says And do not set up any other god with Allah or humanity Or you will be cast into hell Blameworthy and rejected We've seen these two words before Maluman Not just blameworthy Blamed and rejected
+
+[02:32](https://youtu.be/JejgPIYdyUc?t=152) Humiliated So he says ذَٰلِكَ مِمَّا أَوْحَىٰ إِلَيْكَ رَبُّكَ مِنَ الْحِكْمَةِ All of these previous rulings Starting from the prohibition of shirk Which will also end on the shirk as well Extending through all the other rulings Up to this point are all wisdom Someone who applies them Will find that the life in this world improve significantly and the life in the next world will also improve significantly.
+
+[02:57](https://youtu.be/JejgPIYdyUc?t=177) Imam Abu Sa'ud says that in the Reza from Sayyidina Abdullah ibn Abbas that you know these 18 verses were in the tablets that were given to Sayyidina Musa . So this is part of the wisdom that was revealed in the Torah which is also you know aligns with the beginning of the surah that what allah said about what he gave to say the musa in the torah and that this quran is superior so there's you know there's the quran contains the wisdom it had and also more it surpasses it so allah subhanahu wa ta'ala says you know that this is that wisdom use it benefit from it and then so the root word of hikmah means to build
+
+[03:42](https://youtu.be/JejgPIYdyUc?t=222) something well constructed well well, it's tightly built, no loose parts and watertight you could say. So Hikmah indicates the best way something can be done. And so the previous verses offer the best rulings on how to live in the best possible way.
+
+[03:59](https://youtu.be/JejgPIYdyUc?t=239) And that is the nature of wisdom and that's the nature of revelation. Those who follow revelation, they're not following some ideas other people may do. Rather what they're doing is that they're following, you know, revelation given given to us by the Lord of all beings, the creator of everything, and there's nothing that can compare to his knowledge and wisdom, subhanahu wa ta'ala.
+
+[04:25](https://youtu.be/JejgPIYdyUc?t=265) And then he said, wala taj'al ma'a Allahi ilahan aakhir, and don't associate with Allah, don't deify anything else with Allah. So, you know, whether it's, you know, an idol, whether it's an idea, whether it's your own ego, nothing.
+
+[04:46](https://youtu.be/JejgPIYdyUc?t=286) And, you know,
+
+[04:49](https://youtu.be/JejgPIYdyUc?t=289) Unless you're tossed into the hellfire. And, you know,
+
+[04:59](https://youtu.be/JejgPIYdyUc?t=299) SubhanAllah, you know, distant from the mercy of Allah. So Maluman, so firstly he said Jahannam, so Fatulqa, so Ilqa means to throw something, it has an implied meaning of from a great height, which suits the word Jahannam because the root word from Rakiya Jahnaam, like a very deep well, or from Tajahum, which is to frown, so it's a place where Allah's anger is manifested.
+
+[05:25](https://youtu.be/JejgPIYdyUc?t=325) And so both, you know, the angels will be angry for the sake of Allah, Allah's wrath will descend on these people. So the punishment comes. So they're thrown from a great height from above all the way down into the pits of hell right down there. there so both meanings play well into the verse and also maluman so blamed you know criticized by the men the jinn the angels everyone even the people of hell will criticize each other and you know madhura distance from the mercy of allah humiliated and distance when they need mercy on the day of judgment it won't be there they won't feel they don't get any of it you know because they've committed the capital crime here, which is kufr.
+
+[06:08](https://youtu.be/JejgPIYdyUc?t=368) So disbelief in Allah Azza wa Jal. And there's many forms of disbelief, but the most prevalent form of disbelief in the time of the Prophet Sallallahu Alaihi Wasallam amongst the pagan Arabs was paganism, was idolatry. So that's why it's, you know, إِنَّ اللَّهَ لَا يَغْفِرُ وَيُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَنْ يَشَاءُ Like we see a verse earlier in the Quran, And Allah doesn't forgive that others are deified with him So he'll forgive anything else besides that But we know, like on the Day of Judgment We know that someone who disbelieves in, say, one of the messengers And then he turns up on the Day of Judgment He's going to be thrown into hell Just like someone who worshipped an idol So there are other things, acts of kufr Acts
+
+[06:53](https://youtu.be/JejgPIYdyUc?t=413) that take a person out of Islam That are not forgiven
+
+[06:58](https://youtu.be/JejgPIYdyUc?t=418) So they're all included in that verse And in this verse Don't worship anyone else besides Allah Don't disbelieve in Allah And the things that he has commanded you to believe in So it's just that the most significant Or the most prevalent form of disbelief In that time is mentioned in the verse
+
+[07:21](https://youtu.be/JejgPIYdyUc?t=441) We talked about the meanings of hell And then he said So one of the forms of that Is also the double standards He said
+
+[07:40](https://youtu.be/JejgPIYdyUc?t=460) Has your Lord favoured you pagans with sons and taken angels as his daughters? You are truly making an outrageous claim. So, Asfah comes from Safwa, which means the pure or the best. So, what this means, so asfa is when you choose something to be yours you know you look at something okay that's the best of this bunch i'm taking that for myself right so like for example the word sawafi would be used to describe uh the spoils of war the best of them that the the leader or the king would take so here what's happening you have the pagan arabs we've looked at similar concepts before who they I mean, it's jahiliyyah,
+
+[08:25](https://youtu.be/JejgPIYdyUc?t=505) it's literally ignorance, where, you know, they preferred sons to daughters. Sons are a blessing and daughters are a blessing. And each, you know, are beloved in their own way to their parents who have a sound fitrah. And, you know, this culture that creeps in is just ignorance.
+
+[08:44](https://youtu.be/JejgPIYdyUc?t=524) Even in the Muslim countries now, you know, and in many societies, societies where they will prefer to have sons to daughters for various reasons with the Arabs or we'll have to provide for our daughter she won't she won't be any good she won't bring in any money she won't be able to fight in wars what if she you know gets into a situation that brings humiliation on the family we're going to have to provide for her so all of these things you know all of the reasons are bogus reasons isn't they're not legitimate reasons you know they committed committed murder so anyway they disliked having daughters and lest anyone you know still have this idea that you know sons are better than daughters i'm speaking as a son of my parents you know uh the lineage
+
+[09:29](https://youtu.be/JejgPIYdyUc?t=569) of the messenger of allah sallallahu alaihi wasallam that continued continued through one of his daughters not through one of his sons so allah you know maybe allah made it this way, this is what Imam As-Sakhaawi says in his Al-Maqasid Al-Hassanah that you know the daughters are a source of barakah and lest anyone think otherwise look at this scenario right his lineage goes through Sayyidah Fatimah radiallahu ta'ala anha wa ardoha right and not through one of his sons and all were blessed right but lest anyone think you know daughters are something secondary no but this is what they did so they said we don't like daughters we like sons but when it came to you know so they choose sons but then when they came to deifying other things with
+
+[10:14](https://youtu.be/JejgPIYdyUc?t=614) allah they said that the angels are women in athens right the angels are female and they're the daughters of god so like where are you getting the idea that he has you know children and why have you chosen the gender that you dislike and they said well that's what god has has you know of you know for children why and then also like abu saoud says another act of kufr is actually them saying that the angels are you know female that's not the case right they're genderless allah subhanahu wa ta'ala created them like that and you know just idea so why is that disbelief because they're making claims about god something as we saw in the previous uh session now
+
+[11:00](https://youtu.be/JejgPIYdyUc?t=660) you know and don't follow what you have no knowledge of so So how dare you say that, you know, the angels are female. There's no basis for this, right? So Allah criticizes them, the pre-Islamic Arabs, who preferred sons over daughters. And He mocks their belief, right, that Allah subhanahu wa ta'ala would choose sons for them, as Sayyid Tamtawi says, but take daughters for himself, claiming the angels to be his daughters.
+
+[11:25](https://youtu.be/JejgPIYdyUc?t=685) Allah, as their Lord,
+
+[11:28](https://youtu.be/JejgPIYdyUc?t=688) did your loving lord choose and select you to have sons right and meaning he's your loving lord he's given you all of these blessings he's given you sons and daughters the sons that you really like he's given you both and then uh you you make all these fake false claims about him how dare you you?
+
+[11:49](https://youtu.be/JejgPIYdyUc?t=709) How dare you? After all he does for you, you do this? You know, very terrible quality. So Allah Azza wa Jalla questions why they ascribe to him the very thing they dislike for themselves, dogs, especially given their practice of burying dogs alive out of shame or financial burden.
+
+[12:10](https://youtu.be/JejgPIYdyUc?t=730) And then he said, He said, has he done this and has he taken,
+
+[12:25](https://youtu.be/JejgPIYdyUc?t=745) so as Imam al-Bukhari mentioned, there's takalluf in this, there's force, there's a meaning of force because they're not divine and they're not fit to be the children of God in that sense. Allah doesn't have children, He's supreme beyond that, right?
+
+[12:44](https://youtu.be/JejgPIYdyUc?t=764) So something that isn't suited for that role, has He gone and made it for that role? أعوذ بالله أعوذ بالله وَاتَّخَذَ مِنَ الْمُلَيْكَةِ إِنَاثًا And then He said, إِنَّكُمْ لَتَقُولُونَ قَوْلًا عَظِيمًا You are saying a tremendous, a heinous statement, right?
+
+[13:07](https://youtu.be/JejgPIYdyUc?t=787) by, you know, Allah, you know, they're saying that Allah subhanahu wa ta'ala is like one of these perishing bodies that we have, you know, in order for him to have children, right?
+
+[13:26](https://youtu.be/JejgPIYdyUc?t=806) There's nothing like him whatsoever. And then, you know, the children, the ones that they don't like, the gender they don't like, they're ascribing that to him. and then you know they describe the angels as being in a female these things they have no authority to say it's really heinous and horrible statement and you know without any authority without any proof without any basis they're saying this about allah azzawajal right and then allah subhanahu wa ta'ala he's clarified this it's obvious it's true many a time he's clarified it but they don't seem to understand it so he clarifies it further وَلَقَدْ صَرَّفْنَا فِي هَذَا الْقُرْآنِ لِيَذَّكَّرُوا وَمَا يَزِيدُهُمْ إِلَّا نُفُورًا We have surely varied the signs in
+
+[14:11](https://youtu.be/JejgPIYdyUc?t=851) this Quran, so perhaps they may be mindful, but it only drives them further away. So لِيَذَّكَّرُوا, we'll talk about that. So Allah says that, وَلَقَدْ صَرَّفْنَا صَرَّفَ تَصْرِيفًا
+
+[14:26](https://youtu.be/JejgPIYdyUc?t=866) وَتَصْرِيفًا رِيَاحًا Allah talks about how winds are changed. Sometimes the wind comes from the north and then from the south and then from this direction and that direction. It's always changing. So Allah does that. He says, وَلَقَدْ صَرَّفْنَا فِي هَذَا الْقُرْآنِ That we have varied the message in this Quran.
+
+[14:42](https://youtu.be/JejgPIYdyUc?t=882) So it's not just one thing being said in one way. It's one thing. The message is simple and there's various elements to it. Belief in Allah, belief in the messenger, belief in the last day. You know, avoid the things that will lead you to the hellfire. do the things that are leading to allah's pleasure and and paradise that's a simple message and then allah explains it in one way and then another way sometimes there's a command sometimes there's a prohibition sometimes there's a story sometimes there's a wisdom sometimes there's a reminder all of these things sometimes there's a rhetorical question sometimes there's the statements all of these things so we can understand the matter in a way that's relevant to us in a way that that goes in right because not people not everyone
+
+[15:28](https://youtu.be/JejgPIYdyUc?t=928) learns in the same way so allah's varied the message and why very powerful word in order for them to have a strong powerful reminder so someone who engages in this you know in this action his move to the core of his being the the depths of his heart are shaken, and he realizes, yes, whoa, I mean, like, I've explained verses of the Quran at times, you know, to people, and they're just shook, like, wow, is this what's being said?
+
+[16:03](https://youtu.be/JejgPIYdyUc?t=963) You know, especially something about, say, the Day of Judgment or the punishment of Allah, and it really shakes them. That's why Allah revealed the Quran, this close Quran, easily accessible, easily understood. So it's very, very, very the message presenting it in different ways so people can reflect deeply and benefit from it but despite this the only thing that it does increase them in is running away right so like a herd of deer gazelles running away you know um something that's meant to make them turn to allah and something that's been made easy easily understandable palatable you know Instead of turning them to Allah,
+
+[16:48](https://youtu.be/JejgPIYdyUc?t=1008) they actually run away from Allah Azza wa Jal.
+
+[16:53](https://youtu.be/JejgPIYdyUc?t=1013) It's not like it's actually something negative, no. But rather because they're choosing to avoid its message.
+
+[17:03](https://youtu.be/JejgPIYdyUc?t=1023) Their egos and the fun lifestyle that they have and all of these things, that is what they prefer. And they want to ignore the message. they want to ignore the messenger they want to ignore the consequences of being alive of having to face Allah Azza wa Jal on the day of judgement having to stand before him so it's inconvenient so the more convincing the message the stronger the proofs the deeper the reminders the more they run away
+
+[17:39](https://youtu.be/JejgPIYdyUc?t=1059) who's to blame it's just themselves
+
+[17:43](https://youtu.be/JejgPIYdyUc?t=1063) Right, liyadhakru, really shakes, different to liyatadhakru, right, so that would, the longer wording indicates, you know, so that they stop and reflect, here it's deep. So then Allah says here, look, if you want about your idols, this is what would happen, Qul law kana ma'ahu alihatun kama yakuloon idhan labtaghaw ila dhil arshi sabila.
+
+[18:04](https://youtu.be/JejgPIYdyUc?t=1084) Say O Prophet, had there been other gods besides him, as they claim, baseless claim, then they would have certainly then they would have certainly sought a way to challenge the lord of the throne this is a very powerful verse and so it says um firstly let me just talk about two things here uh is to seek with might and with all your might and men and effort and everything and then the second thing is the dhil arsh the possessor of the throne generally whenever the throne is mentioned it's talking about the tadbir of allah that allah's planning and maintaining and governing of everything that exists it's not
+
+[18:49](https://youtu.be/JejgPIYdyUc?t=1129) you know insignificant you know from the quantum uh you know from quantum physics you know the level of quantum particles to microscopic particles to you know um our cells and the mitochondria within ourselves and you know our physical bodies and then you know the universe around us and all of these things in every moment the smallest division of time allah is is actively controlling and managing every bit of it so then he used the word it's really indicating this being of absolute perfection of absolute authority of absolute power and knowledge of wisdom this they're going to try and challenge him subhanahu wa ta'ala right
+
+[19:34](https://youtu.be/JejgPIYdyUc?t=1174) where would they end up they are insignificant the non-existence in reality but had there been other gods besides him they would have tried to challenge him where would they have ended up right so so allah says here so um the two interpretations this verse the first is which is the strongest the dominant position if there were other gods they would have tried to reach allah they would have tried to get to allah he's not even in a place that's the the first thing the owner of the throne to claim part or all of his power and dominion this doesn't happen because allah alone governs the universe in perfect harmony you know so what he's saying is that had there been other gods they would have individually or
+
+[20:20](https://youtu.be/JejgPIYdyUc?t=1220) in groups bonded together and they would have come and tried to oppose allah's reign and authority his divinity just Just like you see in, you know, in Greek mythology and other mythologies and, you know, they're all scared of the top deity or whatever, but then they're all trying to undermine him or, you know, take him down.
+
+[20:42](https://youtu.be/JejgPIYdyUc?t=1242) These kind of ideas and this is, you know, this is how, because they're humans, these people are who are making up these stories about all these false idols. And, you know, this is generally what kings do as well, right? You know, kings are not satisfied with their kingdom.
+
+[20:59](https://youtu.be/JejgPIYdyUc?t=1259) They want their name to be, you know, the one who conquered, you know, the seven oceans and everything, the seven seas, all of this, right? So Allah Azza wa Jalla is saying, had there been other beings, other gods, quote-unquote, other deities, besides Allah, they would have all tried to take over his dominion.
+
+[21:19](https://youtu.be/JejgPIYdyUc?t=1279) Allah is the king of everything, which shows that they're, you know,
+
+[21:25](https://youtu.be/JejgPIYdyUc?t=1285) they're inferior to him subhanahu wa ta'ala and also everything would have been chaos we see in another verse that you know they would have been in chaos but do we see that no we see the world running perfectly we see like you know there are eight billion people on the planet and pretty much they are and i know conditions are difficult for a lot of people but But generally they get fed, they get water, they get rest.
+
+[21:53](https://youtu.be/JejgPIYdyUc?t=1313) And they're living their lives and he's keeping them all alive. There's all the birds and all the animals and all the fish and all the insects and every single thing, the world's working, the world's still spinning. And the water that comes down every year, the same amount gets evaporated, it rains again, spreads in different places.
+
+[22:12](https://youtu.be/JejgPIYdyUc?t=1332) Everything is in place. So are there other gods besides him? No. No, right, no, and this is, you know, this is, you know, this is beings by their nature, you know, people end up wanting to take possession of what others have, this is why you have wars, this is why you have people trying to take the land of others, and, you know, this is the way things are, so Allah subhanahu wa ta'ala said, that's what would have happened.
+
+[22:38](https://youtu.be/JejgPIYdyUc?t=1358) That is the first position, Imam Ibn Kathir mentioned the second position, which is that that had there been other gods, they would have all sought Allah to worship him, to go and say to him that, you know, you are the only one who deserves worship and you are the perfect being and we don't deserve worship.
+
+[22:55](https://youtu.be/JejgPIYdyUc?t=1375) And then they would have surrendered to him and worshipped him, which also is a good position, makes sense. And, you know, he's saying that, you know, basically that these people who are worshipping the idols, their worship is wasted because the idols are not worthy of worship and even if they were real gods, even those gods would have worshipped Allah subhanahu wa ta'ala because how perfect he is.
+
+[23:22](https://youtu.be/JejgPIYdyUc?t=1402) He is the only one who is divine and deserves worship. None of them, even they would have recognized it. So then he says an immediate rebuttal and response to them. Subhanahu wa ta'ala amma yaquluna uluwan kabira. And so we talked about a muster before, an infinitive.
+
+[23:44](https://youtu.be/JejgPIYdyUc?t=1424) So you can say daraba zaidun hit, daraba zaidun, zaidun hit, zaid hit. And then you can emphasize it with a darban, zaid hit hard, you can say a darban. And so this word Uluwan is also used to emphasize Ta'ala So the word Ta'ala, this pattern Indicates hyperbole or great effort So normally the emphasizing word, the Mastar Is the exact infinitive of the verb that's used But Allah changed it to show that there's no effort It's just His very nature, His own perfection So he says, instead of saying subhanahu wa ta'ala ta'aliyan, he says subhanahu
+
+[24:29](https://youtu.be/JejgPIYdyUc?t=1469) wa ta'ala uluwan, from loftiness, even though ta'ala, the verb is derived from this word ulu, and uluwan is indefinite, and then kabiron, great, huge, and then that's also indefinite, you know, kabiron is really powerful.
+
+[24:45](https://youtu.be/JejgPIYdyUc?t=1485) powerful. So Allah says He is far beyond what they are saying. So very eloquent verse, Subhanahu
+
+[24:56](https://youtu.be/JejgPIYdyUc?t=1496) affirming his flawlessness. So Subhanahu entails you could read it as I affirm his his flawlessness.
+
+[25:08](https://youtu.be/JejgPIYdyUc?t=1508) And he is lofty, transcendent beyond flaws, transcendent beyond imperfections.
+
+[25:18](https://youtu.be/JejgPIYdyUc?t=1518) So the root word is sabaha, to travel far and fast, signifying Allah is flawless, far from any sort of blemish or imperfection. And you know, that's all negated. And then not only far is he far from anything he's lofty above like they don't he's not of the the category the genus of you know the things that um
+
+[25:43](https://youtu.be/JejgPIYdyUc?t=1543) uh have flaws i mean like if you were to draw uh a two-dimensional if you just want to just draw a triangle on a piece of paper does that triangle triangle itself have a shadow when it's there you know on the paper no it doesn't right because only three-dimensional objects have a shadow you could draw a three-dimensional triangle but we're not talking about that we're talking about just a triangle so that it's not from its nature to have flaws and Allah Azzawajal it's not from his nature to it's not from his nature to have a shadow and allah's nature is his being his quality is that he doesn't have imperfections
+
+[26:28](https://youtu.be/JejgPIYdyUc?t=1588) at all at all subhanahu wa ta'ala he's absolutely perfect right that's what the verse is saying
+
+[26:40](https://youtu.be/JejgPIYdyUc?t=1600) far above what they say what they're claiming again and again and again you know instead of saying it just once and shutting up you know these people made it there you know inveterate practice that's all they say that's all they do that's all they talk about right and
+
+[26:56](https://youtu.be/JejgPIYdyUc?t=1616) you know subhanallah
+
+[27:04](https://youtu.be/JejgPIYdyUc?t=1624) far beyond any sort of imperfection so then the next verse he says
+
+[27:19](https://youtu.be/JejgPIYdyUc?t=1639) The seven heavens and the earth and all those in them glorify him. There's not a single thing that does not glorify his praises, but you simply cannot comprehend their glorification.
+
+[27:32](https://youtu.be/JejgPIYdyUc?t=1652) Let's look at this. So he says,
+
+[27:40](https://youtu.be/JejgPIYdyUc?t=1660) The seven heavens, so our universe is the first heaven, the first sky. sky it's like a ring thrown in a vast desert compared to the second sky that's like a ring thrown in a vast desert compared to the third sky the fourth fifth sixth this is how it is then the footstool and the throne beyond our imagination it's just amazing i mean we don't we can't even see the whole of our universe we can only see the observable universe and it's just you know and you know it's just amazing right and then the the millions of galaxies within it and and then the trillions of stars.
+
+[28:16](https://youtu.be/JejgPIYdyUc?t=1696) So what he's saying is every single particle in existence is declaring his flawlessness. To sabihu lahu. Everything he's saying, Allah Azza wa Jal, is flawless. You, me, those, you know, وَمَنْ فِيهِنَّ and those in it.
+
+[28:32](https://youtu.be/JejgPIYdyUc?t=1712) So the only one who's not doing it is a disbeliever, a kafir, someone who turns away from God. So we voluntarily say subhanAllah, And then involuntarily every atom, every molecule of our body is saying that and affirming this for Allah Azza wa Jal that he is absolutely perfect.
+
+[28:54](https://youtu.be/JejgPIYdyUc?t=1734) And this is everything, single thing. And then to highlight this, so he says both animal and inanimate things do this. The stars, the galaxies, the planets, the water, molten lava, the volcanoes, the ice caps, every single thing is doing this.
+
+[29:17](https://youtu.be/JejgPIYdyUc?t=1757) The animals, we see that everything has its own type of intelligence. So the ulama here, actually I'll save this for the next bit. So there were studies done like two, you know, good cop, bad cop.
+
+[29:34](https://youtu.be/JejgPIYdyUc?t=1774) One person walked into a room and shouted at a flower and then left. And then another person would come in and talk to it nicely. And it would have an effect on the flower, on the plant, right? And it would actually have a chemical effect when that person came in. So everything, just because something seems to be inanimate to our eyes, it doesn't mean that it is entirely like that yes it may not have the reason and the rational faculties that human beings have but there's some degree of understanding everything has that's why he says you know that everything glorifies him and then he says وَإِمِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ let's understand this so you have a double negative you didn't do you're
+
+[30:20](https://youtu.be/JejgPIYdyUc?t=1820) nothing but a coward you could say to someone right You are nothing, so you negated him being male, you negated him being a father, you negated him being a son, you negated him being a baker, all of these things, but a coward.
+
+[30:38](https://youtu.be/JejgPIYdyUc?t=1838) So the only thing you affirm for him is cowardice. So you can do that in Arabic, you can do it with ma and illa, and then in and illa, there's various ways of doing it, lama and illa, but the strongest one is with in and illa. So there's absolutely no single thing وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ Except that it declares his flawlessness And it affirms his praise It claims Allah has every perfection So there's a balance So negating all flaws and then affirming every perfection So every single thing And we don't understand, we don't see it So there are two positions regarding this and so the ulama said
+
+[31:23](https://youtu.be/JejgPIYdyUc?t=1883) that the first position is bilisanil maqal like verbally right so this so imam al-bika'i combines both but some say that every single thing can speak and articulate in its own way it's not necessary that they use language like our language or there's something it's saying it's saying allah's that allah is perfect and flawless and perfect it has no flaws and has every perfection and so some say that every single thing has a tongue of its own and is articulating it and this is the case we have a case of the Messenger of Allah Sallallahu Alaihi Wasallam he was holding pebbles and the pebbles were saying Allah's flawless and then he tipped them into the hands of Sayyidina Abu Bakr as-Siddiq and they continued one of the miracles that people saw from him
+
+[32:08](https://youtu.be/JejgPIYdyUc?t=1928) so that's the reality of it and there were others of the ulama who said that um it's it's not meaning that the state the things they are are claiming allah's perfection so you exist i exist we occupy space anything that occupies space is dependent on that space so if that space was removed and that body could no longer exist there so it's needy need is a sign that it's not independent something that's not independent that's a sign that it's being created or its existence is merely possible if it's merely possible how do you exist what is there that necessitated you to exist right now or when you were born it has to be an external force so there is a being who's beyond who's not
+
+[32:53](https://youtu.be/JejgPIYdyUc?t=1973) necessary who's not dependent on anything his his being is absolutely necessary he created everything so others have said it it's it's this this way that everything declares his perfection. Imam al-Biqa says those that can articulate do so and those that can't it's in the second way.
+
+[33:10](https://youtu.be/JejgPIYdyUc?t=1990) But the former is the strongest position. Just because we don't understand it, that's why he says but you don't understand, you don't have a deep grasp of their tasbih and how they say it. Everything is doing it.
+
+[33:26](https://youtu.be/JejgPIYdyUc?t=2006) But then what about those who fall short of this then when it comes to voluntarily and and verbally doing it. So, you know, this reflects on how people fall short in recognizing Allah's perfection and worshipping Him, right? Despite this, Allah is haleem, ever-clement, right?
+
+[33:42](https://youtu.be/JejgPIYdyUc?t=2022) Forbearing. He is not quick to get angry. He is not quick to punish. So He lets them off. And we ask Allah for His hizm, you know, regarding us and our flaws always. Ameen, Ya Rabbul Alameen. And the ghafoor, willing to forgive absolutely everything. You know, He shows immense mercy and forgiveness to those despite their flaws.
+
+[34:02](https://youtu.be/JejgPIYdyUc?t=2042) So why are you worshipping all these things that don't even exist when you have this being of absolute perfection, this supreme being who deserves worship? Go and worship him. So let's stop here. We will continue inshallah. Wa sallallahu ala sayyidina Muhammad wa ala alihi wa sahbihi wa sallam walhamdulillahi rabbil alameen.

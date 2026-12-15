@@ -1,0 +1,50 @@
+{
+  "title": "Tafsir of the Whole Qur'an in 30 Hours",
+  "title_ar": "تفسير القرآن",
+  "teacher": "Mufti Abdurrahman Mangera",
+  "playlist": "https://www.youtube.com/playlist?list=PLTgDm4XwxaRL88bIXJsBxj6hqJTCqIFya",
+  "language": "auto",
+  "description": "English lesson series (ZamZam Academy, playlist '30 Days with the Qur'an'): Mufti Abdur-Rahman ibn Yusuf Mangera, commentary on the whole Qur'an, one part (juz') per lesson. 30 recordings, about 30 hours.",
+  "origin": {
+    "type": "youtube",
+    "folder": "Tafsir/Tafsir of the Whole Qur'an in 30 Hours/Mufti Abdurrahman Mangera"
+  },
+  "notes": [
+    "Lesson number = position in the playlist = part of the Qur'an.",
+    "Mufti Abdurrahman Mangera is Hanafi: no Shafi'i fiqh authority.",
+    "Titles and topics: juz' boundaries of the standard mushaf (2026-12-08), checked against lessons 15 and 30; the teacher may stop a little before or after them."
+  ],
+  "topics": {
+    "1": "Juz' 1: al-Fatiha 1 to al-Baqara 141",
+    "2": "Juz' 2: al-Baqara 142 to al-Baqara 252",
+    "3": "Juz' 3: al-Baqara 253 to Al Imran 92",
+    "4": "Juz' 4: Al Imran 93 to an-Nisa' 23",
+    "5": "Juz' 5: an-Nisa' 24 to an-Nisa' 147",
+    "6": "Juz' 6: an-Nisa' 148 to al-Ma'ida 82",
+    "7": "Juz' 7: al-Ma'ida 83 to al-An'am 110",
+    "8": "Juz' 8: al-An'am 111 to al-A'raf 87",
+    "9": "Juz' 9: al-A'raf 88 to al-Anfal 40",
+    "10": "Juz' 10: al-Anfal 41 to at-Tawba 92",
+    "11": "Juz' 11: at-Tawba 93 to Hud 5",
+    "12": "Juz' 12: Hud 6 to Yusuf 52",
+    "13": "Juz' 13: Yusuf 53 to Ibrahim 52",
+    "14": "Juz' 14: al-Hijr 1 to an-Nahl 128",
+    "15": "Juz' 15: al-Isra' 1 to al-Kahf 74",
+    "16": "Juz' 16: al-Kahf 75 to Ta Ha 135",
+    "17": "Juz' 17: al-Anbiya' 1 to al-Hajj 78",
+    "18": "Juz' 18: al-Mu'minun 1 to al-Furqan 20",
+    "19": "Juz' 19: al-Furqan 21 to an-Naml 55",
+    "20": "Juz' 20: an-Naml 56 to al-'Ankabut 45",
+    "21": "Juz' 21: al-'Ankabut 46 to al-Ahzab 30",
+    "22": "Juz' 22: al-Ahzab 31 to Ya Sin 27",
+    "23": "Juz' 23: Ya Sin 28 to az-Zumar 31",
+    "24": "Juz' 24: az-Zumar 32 to Fussilat 46",
+    "25": "Juz' 25: Fussilat 47 to al-Jathiya 37",
+    "26": "Juz' 26: al-Ahqaf 1 to adh-Dhariyat 30",
+    "27": "Juz' 27: adh-Dhariyat 31 to al-Hadid 29",
+    "28": "Juz' 28: al-Mujadala 1 to at-Tahrim 12",
+    "29": "Juz' 29: al-Mulk 1 to al-Mursalat 50",
+    "30": "Juz' 30: an-Naba' 1 to an-Nas 6"
+  },
+  "topics_label": "Part (juz')"
+}

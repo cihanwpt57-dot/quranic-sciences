@@ -1,0 +1,125 @@
+# 059 - Sura al-Baqara 208-210
+
+[00:27](https://youtu.be/1XisqScvDoI?t=27) Al-Fatiha.
+
+[00:51](https://youtu.be/1XisqScvDoI?t=51) As-salamu alaykum wa rahmatullahi wa barakatuhu. So we looked at these ayat That Allah subhanahu wa ta'ala talked about The types of people when it comes to asking Allah Those who ask only for this life And those who ask for Their focus is the next life But they also ask for the good of this life
+
+[01:13](https://youtu.be/1XisqScvDoI?t=73) Because the believer He uses the blessings in his life As something to spur him on To draw him closer to Allah subhanahu wa ta'ala Through gratitude and these sorts of things
+
+[01:26](https://youtu.be/1XisqScvDoI?t=86) But they also ask for the afterlife And protection from the hellfire And then we looked at the types of people That there are
+
+[01:34](https://youtu.be/1XisqScvDoI?t=94) The hypocrites Whose claim to Iman Is not sincere, it's not genuine And they're just making a claim And they'll go out and they'll argue with people And their efforts And their struggle It's about
+
+[01:51](https://youtu.be/1XisqScvDoI?t=111) Al-fasad and you know unbalancing society right fitna and facade and it's not about facilitating ma'afs for people it's not about obedience to Allah Subh'anaHu Wa Ta-A'la
+
+[02:06](https://youtu.be/1XisqScvDoI?t=126) so you know and there are people like this you know from the believers from the people who claim the believers the hypocrites and those also the Disbelievers And then we have Such a person Who would do anything To please Allah subhanahu wa ta'ala And if he meant selling himself Just to attain the pleasure of Allah He'd be there Right At a discounted price Just so he could sell himself You know to please Allah This is someone that So we looked at how You know Doing Doing good deeds and stuff Is compared to someone Someone going through the process of a sale Just, you know, for the Prophet And the Prophet here would be what?
+
+[02:51](https://youtu.be/1XisqScvDoI?t=171) The pleasure of Allah subhanahu wa ta'ala So, from these verses The surah continues to look at Allah subhanahu wa ta'ala
+
+[03:02](https://youtu.be/1XisqScvDoI?t=182) Addresses the believers here again يَا أَيُّهَا الَّذِينَ آمَنُوا We said this address intrinsically has honoring in it, right? Because, yeah, you know, this You call someone who's far away, but not literally in rank but here there's a difference of opinion on this on who is being addressed and Abu Su'ud as he said earlier in the surah
+
+[03:29](https://youtu.be/1XisqScvDoI?t=209) he said that this for you who believe is in quotation marks so what does the ayah say ya ayyuh ladheen amanu dukhulu fis silmi kafatan wa la tattabi'u khutuwaat ash-shaytaan Innahu lakum aduwum mubeen O you who have believed Enter into Islam completely and perfectly And do not follow the steps of Satan Indeed he is to you a clear enemy So who's being addressed?
+
+[03:55](https://youtu.be/1XisqScvDoI?t=235) And according to Abu Suud It's these hypocrites Who are not really in submission and surrender To Allah subhanahu wa ta'ala Their iman isn't quite there so they're addressed with the intention of oh you who have believed you know that claim you know do so fully right and you know others have argued that you know talking to the believers and you know saying oh you believe um it comes down to the word silm as well what does silm mean and you know some have uh um and what does kafat and there's a lot of this with differences in this ayah so one
+
+[04:40](https://youtu.be/1XisqScvDoI?t=280) meaning which is gleaned from all of these is if silm silm can either mean we enter into silm which we are saying is you know synonym of Islam, complete submission and surrender to God so if we are saying that it means it doesn't mean that, the other meaning is that you know silm is a state of when there is no war when there's no dispute, when there's no difference so, and then that's one meaning which is not the dominant meaning, but I'll mention it is that, you mean all of you enter into Islam together as one unit where you have no differences that's one meaning but what is being said and the dominant position of Abu Sa
+
+[05:25](https://youtu.be/1XisqScvDoI?t=325) 'ud and others is Allah subhanahu wa ta'ala is saying, all you who have believed and who claim to have belief and a fortiori a fortiori a fortiori to you know a believer who has in some weakness in his iman enter into islam completely enter into islam and then you have the word so obviously in tajweed when you recite it is a mud of six harakat
+
+[05:58](https://youtu.be/1XisqScvDoI?t=358) So it comes from the Which is to refrain And so Is basically It means all of you, everything So it's as though they're refraining from separation They're remaining together
+
+[06:15](https://youtu.be/1XisqScvDoI?t=375) So there's one interpretation
+
+[06:19](https://youtu.be/1XisqScvDoI?t=379) This is where grammar comes in And the rhetorical choices the grammatical choices give rhetorical effects right so so you have the meaning of kaafatan and it could mean all of you collectively enter into sin you know as we said you know as one unit so there's no difference or what it means is all of you believers enter into islam with complete Absolute Full submission and surrender So you're doing all the obligations And you're avoiding all the Prohibitions And that which is encouraged you're doing it You have it in your life that which is discouraged You're shunning it A complete
+
+[07:05](https://youtu.be/1XisqScvDoI?t=425) state of Submission and surrender to Allah That's what's being said And that's what's being asked You know you have a person You might have faults, you might have flaws You might have sins sins, right? And what does a believer do, a believer who has sins in his life?
+
+[07:21](https://youtu.be/1XisqScvDoI?t=441) You know he does his best to try and get these sins out of his life. But when he falls into a sin, Allahumma ghfir li wa tawba alaiya, he asks for forgiveness and makes tawbah, turns back to Allah, resolves not to do this again. If he messes up, fine, he has tawbah again. But this is part of sin, right?
+
+[07:37](https://youtu.be/1XisqScvDoI?t=457) And the proof is, inna allaha yuhibbu tawwabeen, Allah loves those who make tawbah right and tawbah primarily is from sins right so enter into Islam fully so it starts with the attitude so you know these people the hypocrisy were claiming all were believers but they don't really want to submit to Allah subhanahu wa ta'ala so that's what I am saying fully submit yourself give it all up to Allah submit yourselves and you know it's like a person has plans i'll do this i'll do this i'll get married i'll get the job whatever if i have to cut corners i will do but once i've got all that i'll submit no he's saying right now submit if you have faults and flaws work on them right but
+
+[08:23](https://youtu.be/1XisqScvDoI?t=503) submit fully to uh allah enter into sin so that sin is this place like a garden you could say and you enter into it they call it so it's it's a metaphorical entry into a place and so you're being inside it And you're surrounded by it Right
+
+[08:43](https://youtu.be/1XisqScvDoI?t=523) وَادْخُلُوا فِي صِلْمِ كَافَّةً وَلَا تَتَّبِعُوا خُطُوَاتِ شَيْطَانٍ And don't Don't follow the steps of the shaitan So تَبِعَ As I said before To follow اِتَّبَعَ So to assiduously follow Like step by step by step Wherever that person places his feet In walking You do the same Fully following every step of the way Right So and then when you negate it It's like you're not You're not negating any old following in absolutely no way, shape or form should you be following the steps of Shaytan.
+
+[09:18](https://youtu.be/1XisqScvDoI?t=558) That's basically what he's saying. وَلَا تَتَّبِعُوا خُطْوَاتِ شَيْطَانٍ Why? So also the word خطوات or خراء خطوات, plural of خطوة, right, which is the distance between one step and another, right, is the خطوة.
+
+[09:34](https://youtu.be/1XisqScvDoI?t=574) So the khutuwat, the footsteps of the shaitaan
+
+[09:38](https://youtu.be/1XisqScvDoI?t=578) وَلَا تَتَّبِعُوا خُطُوَاتِ شَيْطَانٍ And don't follow the steps of the shaitaan Why? إِنَّهُ In nominal sentence With إِنَّ Powerful Right? And firm, rooted This is not changing This is the way things are إِنَّهُ لَكُمْ To you Right?
+
+[09:54](https://youtu.be/1XisqScvDoI?t=594) Not for anyone else You're being addressed You, every one of you The fact that you're a believer Or you would be a believer If you entered the Salim fully He's an enemy to you And what's an enemy Someone that wants your destruction and harm Even if he comes with a nice Fluttering comment and a smile He wants your destruction And it's indefinite Huge
+
+[10:19](https://youtu.be/1XisqScvDoI?t=619) Enemy And it's open
+
+[10:23](https://youtu.be/1XisqScvDoI?t=623) He claims it He declares it And his actions show it Even if he comes and lies to you at one point Like he did to Sayyidina Adam them it's he's an open enemy right don't be fooled about this and then the word shaitan comes from shaitan to be far from something so he's far from any sort of good even if he comes to you the suggestion of you know i can help you or do this and do that no there's harm and destruction in there for you don't go near him stay away from him
+
+[10:56](https://youtu.be/1XisqScvDoI?t=656) clear clear enemy right and what are his steps does he come and make you say you know there's a person he's in the masjid he's praying is he going to come say go drink that glass of whiskey no right what he does he makes people take small steps because a small step even if someone does it It's like if someone is a practicing believer for example And then if he also just go grab a bottle of wine and drink it There's a lot of guilt you know And there's an aversion to this right So he won't go into it But shaitan comes and you know He bypasses this with small steps So the guilt won't be as much The aversion It's
+
+[11:41](https://youtu.be/1XisqScvDoI?t=701) not like going into the main thing One step after another and whatever And this is how he makes people work So he says don't follow his steps at all None of them Not even the first one Leave him Right And you know And if you do Allahumma astaghfiruq wa atubu ilayk Right You make tawbah You ask for forgiveness But this is shaitan's way Allah saying don't listen to him And those of you who haven't surrendered fully And those of you who don't want to surrender You know the disbelievers Guess why Guess who's been playing games with you Right Shaitan He knows the end consequence of where he's going to go Right He wants everyone there with him So don't listen to him He's your enemy If you knew
+
+[12:26](https://youtu.be/1XisqScvDoI?t=746) someone was out to get you Like you know there's someone out to physically harm you And attack you or whatever And you know If he's giving you instructions Do this do that They're not going to benefit you are they So don't do that So that's what the ayah is saying لا تتبعوا خطوات الشيطان
+
+[12:46](https://youtu.be/1XisqScvDoI?t=766) don't follow his steps because he's an enemy what more can you say إنه لكم عدو مبين right and you know subhanallah so then Allah subhanahu wa ta'ala says فإن زللتم من بعد ما جاءتكم البينات فاعلموا أن الله عزيز حكيم but if you deviate after clear proofs have come to you then know that allah is exalted in might and wise interesting ayah so the word for in is is basically when you slip now in english we
+
+[13:31](https://youtu.be/1XisqScvDoI?t=811) have a slip can be used metaphorically for a mistake you're in a situation and you mistake you mistake mistake you make a mistake so you You say I slipped In Arabic the term Is probably used for that In one narration Or something to that effect Pardon the missteps Of people of Prominence So here the situation Is just that where He says So he's saying Dr.
+
+[14:05](https://youtu.be/1XisqScvDoI?t=845) Mustafa translating as If you deviate The meaning here is Let's look at this After al-bayyinat These bayyinat come to you What's a bayyinat?
+
+[14:20](https://youtu.be/1XisqScvDoI?t=860) A bayyinat is something A clear, decisive Decisive, miraculous proof Or a solid, watertight argument That has come from God Which the Quran contains, right? The Quran has, you know In large amounts These arguments that fully convince you of the truth and the miracles that the Prophet sallallahu alayhi wa sallam brought, the Quran itself, the Quran itself for the Arabs and so on that appreciates Arabic is a miracle and he said so these and so the pattern Fay'ila is used for something which is absolutely supremely clear so it's so clear it's not like a window with dirt all over it
+
+[15:05](https://youtu.be/1XisqScvDoI?t=905) you can't see outside, no it's completely clear, it's like what's on this side you know and what's on the next side that there's no barrier between it it's like you can see everything right the proof is completely clear it shows you that it's the truth and it has come to you so once it's come from any point on after that and it's the allah subhanahu wa ta'ala use the word so means either something to come slowly Or what is coming is great And amazing and tremendous So after these tremendous Huge, amazing, miraculous Proofs from Allah subhanahu wa ta'ala Come to you And then you mess up But in zalaltum, so it doesn't mean a slip Literally, the
+
+[15:51](https://youtu.be/1XisqScvDoI?t=951) meaning is If you yourselves go off course If you yourselves Slip from The way you should be on The route you should be taking if you go Deviate from that If you slip up If you slip from this After it's come to you And you're certain and you're very clear of this fact فَإِن زَلَلْتُمْ مِن بَعْدِ مَا جَاءَتْكُمُ الْبَيِّنَاتُ فَاعْلَمُوا In that case, know Be certain Know this without a doubt Be clear on this أَنَّ اللَّهَ عَزِيزٌ حَكِيمٌ That Allah, the Supreme Being Who has all the qualities of perfection Who sent this who sent this message he is Al-Aziz
+
+[16:36](https://youtu.be/1XisqScvDoI?t=996) right, from Azza fa Ghalaba, right the mighty tremendous
+
+[16:44](https://youtu.be/1XisqScvDoI?t=1004) invincible, invulnerable dominating creator, dominating king, Al-Aziz he has all of these qualities, he can't be overwhelmed he can't be dominated, he can't be conquered it's he who does that to others right, and so So, if that's the case and the proof has come to you and you decide to go off and ignore it, then guess what?
+
+[17:09](https://youtu.be/1XisqScvDoI?t=1029) Any punishment that comes to you, you deserve it. And the punishment will come because he's Al-Aziz. He's dominating. And he's giving you mercy. He's giving you opportunities for this. And you choose to ignore it. Al-Hakeem, sorry, he's Hakeemun, Azizun, Hakeem, so both the indefinite Tanqeer here on Aziz and Hakeem to show tremendous, he's tremendous in these qualities, both of them, huge, amazing, right, Hakeem, and Hakeem means wise, so wisdom, one of the meanings, so absolutely wise, always, right, So one of the meanings is that for those who reject the message
+
+[17:54](https://youtu.be/1XisqScvDoI?t=1074) and guidance has come to them and they're not interested and they're convinced by it but they don't want to know and they go off, wisdom necessitates and wisdom dictates that they receive a punishment. Just like wisdom dictates those that come and surrender fully and avoid the steps of Shaytaan, that they're rewarded.
+
+[18:15](https://youtu.be/1XisqScvDoI?t=1095) Right? And fa'lamu anna allaha azizun. Know that Allah subhanahu wa ta'ala is dominating. Right? And hakeem. And hakeem also means he who makes things or does things in the perfect way. So the way this has been set out and laid out, it's perfect.
+
+[18:31](https://youtu.be/1XisqScvDoI?t=1111) So after all of these signs come And you stray from the path There's the problem Right Your problem You've chosen this If you do this So know that there are implications and consequences Because Allah is Aziz And Allah is Hakeem It's very interesting that this ayah Sheikh Abdul I believe it's Sheikh Abdul Qahir Rijaljani If not Anyway So there's a One of the Muslims Was reciting this verse And there was a Bedouin who was not a believer Right Or he was a believer but he had not Memorized this ayah And the believer Who was reciting this he said And then he
+
+[19:17](https://youtu.be/1XisqScvDoI?t=1157) took out the words Aziz and Hakim and he said Recited Right
+
+[19:24](https://youtu.be/1XisqScvDoI?t=1164) All forgiving merciful And the Bedouin who didn't know this He stopped stopped he said no that can't be it and then the believer realized oh he said yeah azizun hakeem right he goes he said yes he's he's mighty he's powerful he's invincible so he's decided he's judged that things are this way and this believer this this bedouin the reason why he knew this is because he said it's because he understood arabic he understood the context and And he said, for in zalaltum, and if you stray, if you slip, after all these things have come to you, it's like saying, look, I've laid everything out, it's very clear, here are my instructions, you do all of
+
+[20:09](https://youtu.be/1XisqScvDoI?t=1209) this, and if you fail to do so, I'll forgive you. No, right? So the forgiveness comes from someone who mistakenly does something, messes up or doesn't know. No, here everything's been laid out clear for you and then you ignore it and then you go off in that situation, yes, right, this is what you deserve, right, Allah is Aziz and Hakeem.
+
+[20:34](https://youtu.be/1XisqScvDoI?t=1234) So this person figured it out just through his understanding of the Arabic, this is why we say, you know, we know that the Qur'an is someone that appreciates Arabic and the balagha and the beauty of the Qur'an, you know, it surpasses everything, right.
+
+[20:49](https://youtu.be/1XisqScvDoI?t=1249) And he picked up on this immediately, right? SubhanAllah.
+
+[20:58](https://youtu.be/1XisqScvDoI?t=1258) So then the ayah continues, the next one. هَلْ يَنظُرُونَ إِلَّا أَنْ يَأْتِيَهُمُ اللَّهُ فِي الظُّلَلِ مِنَ الْغَمَامِ وَالْمَلَائِكَةُ وَقُضِيَ الْأَمْرِ وَإِلَى اللَّهِ تُرْجَعُ الْأُمُورِ Do they await but that Allah should come to them in covers of clouds and angels as well And the matter is then decided And to Allah All matters are returned So what's this ayah saying So why aren't they believing Why aren't they accepting it Why are they following shaitan In left hand and center Is it the fact Could it be that they are just waiting for a punishment Elegant verse So he says Are they
+
+[21:43](https://youtu.be/1XisqScvDoI?t=1303) waiting What are they watching out for What are they looking for what are they waiting for? Are they waiting for anything except for Allah to come? So this ayah is one of the mutashabihat.
+
+[22:00](https://youtu.be/1XisqScvDoI?t=1320) As we learn in Surah Ali Imran, the verses of the Qur'an are of two types. Al-Muhkamat, those whose meanings are decisively clear with no ambiguity in them and then there are and then the mutashabihat verses whose meaning you know is not absolutely decisively clear so you know either for linguistic or legal or you know um creedal reasons so for example here in are they waiting for allah to come to so if we took this literally saying for for Allah subhanahu wa ta'ala to come so according to surah alayh imran the muhkamad those are decisive are the lens through which we see the other verses the
+
+[22:45](https://youtu.be/1XisqScvDoI?t=1365) muhkamad contextualize these verses so we've got this if you said Allah comes then coming is what? it's movement from a distance to a closer point so that entails being in time being in place Having a body being surrounded by directions All these things are impossible for Allah How do we know this?
+
+[23:08](https://youtu.be/1XisqScvDoI?t=1388) Allah subhanahu wa ta'ala said لَيْسَكَ مِثْلِهِ شَيْءٍ There's nothing like him whatsoever at all So I am surrounded by the six directions I have a body I move from place to place So if nothing's like Allah Then if I can do it and you can do it Then Allah doesn't do it Allah is perfect beyond these things These things are considered imperfections for him And Allah created time and place So he's not bound by their You know by them So how is this verse understood The early Muslims The first three generations There was less complexity in those times What they did is they did what they called Tafwid And Tafwid basically means Where they would negate the literal meaning They wouldn't
+
+[23:53](https://youtu.be/1XisqScvDoI?t=1433) say Allah comes Allah is moving But then after that they say whatever Allah intended intended that's what he intended that's what we believe and they'll take the general meaning of the ayah so here the general meaning is what are they waiting for you know a punishment from Allah to come so that they change before you know in order for them to change right and they're waiting for a punishment so that's the general meaning and then the latest scholars the khalaf from the 300 onwards because of the changing times they said look what we're going to do is we're going going to interpret these verses according, and Allah has revealed the Qur'an which lends itself to this interpretation, we're going to interpret these verses according to A, the muhkamat, right, the decisive verses, like there's nothing like him, and B,
+
+[24:38](https://youtu.be/1XisqScvDoI?t=1478) the Arabic language, and you know, the belief of Islam as well, right, so what they interpreted interpreted it as is are they waiting for anything but Allah's sentence to come or Allah's punishment right and but that is removed and that is mentioned in order to Allah Himself is mentioned in order to show the gravity of the matter and that is such a serious thing Right
+
+[25:24](https://youtu.be/1XisqScvDoI?t=1524) And there's another interpretation
+
+[25:42](https://youtu.be/1XisqScvDoI?t=1542) Which would be Which we would entail That there's something implied So in Arabic you say Ata Zaid, Zaid came But you said Ata Zaid bi Tufaha You mean Zaid brought An apple Right So Dabba And then something else Alters the meaning It could be understood with An
+
+[26:11](https://youtu.be/1XisqScvDoI?t=1571) Omission Which is perfectly valid and normal in Arabic are they waiting for anything but Allah to bring a punishment yeah إِلَّا يَأْتِيهُمُ اللَّهُ so what are they waiting for for Allah to come meaning for Allah's sentence and punishment to come for Allah to bring a punishment في الظلل ضلل plural of this word it basically means anything which overshadows you right so in rays in covers right or rays you could say في ظلل من الغمام so covers of clouds right thick white clouds في
+
+[26:56](https://youtu.be/1XisqScvDoI?t=1616) ظلل من الغمام والملائكة والملائكة for Allah to come with Allah's punishment to come with the the angels, or Allah's punishment to come in these white clouds with angels in them, right, two Qira'at, and if that's the case, if that was to happen, the matter would be resolved, ended, finished, means to end something, so it would be, you know, what they're waiting for for this to happen and then for the matter to be completely finished ended that them to be completely destroyed are they waiting for that you know to happen before they believe right why no
+
+[27:42](https://youtu.be/1XisqScvDoI?t=1662) turn and enter into sin enter into Islam fully right well Allah he told you so so what they're waiting for yes my Punishment to come In overshadowing And overcasting clouds with angels Either angels are coming As the punishment or coming bringing the punishment And you know And in that case if that was to happen Everything would be ended They would not have the opportunity To believe right And all matters Are returned to Allah No one else Right so you and you know your judgment will
+
+[28:27](https://youtu.be/1XisqScvDoI?t=1707) happen in the presence of Allah when you're returned me the whole universe everything right when it ends Allah resurrects us and we returned back to Allah subhanahu wa ta'ala and then he will ask why didn't you believe why did you turn away from these clear proofs that were sent why did you follow the steps of Shaytan right so So, وَإِلَى اللَّهِ تُرْجَعُوا الْأُمُورِ And all matters in every situation are returned to Allah, the Supreme Being, who has all the qualities of greatness and perfection, right?
+
+[29:01](https://youtu.be/1XisqScvDoI?t=1741) And what would you do then, right? SubhanAllah. And, you know, when that happens, what will happen? Those that have done good will be rewarded. Those that surrendered will be rewarded. And those that didn't and those that did bad will be punished. And we ask Allah subhanahu wa ta'ala for protection from every form of His punishment in this life and the next.
+
+[29:21](https://youtu.be/1XisqScvDoI?t=1761) Ameen Ya Rabbal Alameen. Wa sallallahu ala Sayyidina Muhammad wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alameen.

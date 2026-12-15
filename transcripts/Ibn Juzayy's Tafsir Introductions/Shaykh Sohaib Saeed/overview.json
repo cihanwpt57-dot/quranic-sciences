@@ -1,0 +1,31 @@
+{
+  "title": "Ibn Juzayy's Tafsir Introductions (at-Tashil li-'Ulum at-Tanzil), English lessons",
+  "title_ar": "مقدمات التسهيل لعلوم التنزيل لابن جزي",
+  "teacher": "Shaykh Sohaib Saeed",
+  "playlist": "https://youtube.com/playlist?list=PLIOnWT8NHksO8GbnQoL-YhDgo2zkOMjO7",
+  "language": "auto",
+  "description": "English lessons by Dr. Sohaib Saeed (Ibn Ashur Centre for Quranic Studies, CASQI; recorded from 2020) on the introductions (muqaddimat) of Ibn Juzayy al-Kalbi's tafsir at-Tashil li-'Ulum at-Tanzil: revelation and compilation, Qur'anic themes, the sciences tafsir needs, divergence and preference among the mufassirun, history and books of tafsir, abrogation, the readings (qira'at) and stops, eloquence and rhetoric, the miracle and virtues of the Qur'an. 12 recordings, about 16.2 hours.",
+  "origin": {
+    "type": "youtube",
+    "folder": "'Ulum al-Qur'an/Ibn Juzayy's Tafsir Introductions/Shaykh Sohaib Saeed"
+  },
+  "notes": [
+    "Ibn Juzayy al-Kalbi (d. 741) was a Maliki scholar: what is said here about fiqh is not the position of the Shafi'i school.",
+    "Whisper large-v3, without VAD and without hotwords, language auto (English with Arabic quotations). Unreviewed machine output; Arabic terms are likely garbled.",
+    "Topics are the YouTube titles (codes IJ0_0 to IJ0_12 are the channel's numbering of the introductions). Teacher folder with \"Shaykh\" by the repo naming rule; the channel calls him Dr Sohaib Saeed."
+  ],
+  "topics": {
+    "1": "Opening",
+    "2": "Revelation & Compilation / Periods",
+    "3": "Quranic Themes",
+    "4": "Relevant Sciences (1)",
+    "5": "Relevant Sciences (2)",
+    "6": "Divergence & Preference",
+    "7": "History & Books",
+    "8": "Abrogation",
+    "9": "Readings (Qira'at)",
+    "10": "Readings and Stops",
+    "11": "Eloquence & Rhetoric",
+    "12": "Miracles & Virtues"
+  }
+}
